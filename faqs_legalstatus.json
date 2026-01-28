@@ -1,0 +1,4662 @@
+{
+  "category": "criminal_law",
+  "source": "Indian Penal Code & Bharatiya Nyaya Sanhita",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 14,
+  "faqs": [
+    {
+      "id": "faq_murder_001",
+      "question": {
+        "en": "What is the punishment for murder?",
+        "hi": "हत्या के लिए क्या सजा है?",
+        "ta": "கொலைக்கான தண்டனை என்ன?"
+      },
+      "answer": {
+        "en": "Murder (IPC 302 / BNS 103): It is punishable by death or life imprisonment and a fine.",
+        "hi": "हत्या (IPC 302 / BNS 103): इसमें मृत्युदंड या आजीवन कारावास और जुर्माने का प्रावधान है।",
+        "ta": "கொலை (IPC 302 / BNS 103): இதற்கு மரண தண்டனை அல்லது ஆயுள் தண்டனை மற்றும் அபராதம் விதிக்கப்படும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "302",
+          "bns": "103"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["murder", "death penalty", "life imprisonment", "302", "103"],
+          "hi": ["हत्या", "मृत्युदंड", "आजीवन कारावास"],
+          "ta": ["கொலை", "மரண தண்டனை", "ஆயுள் தண்டனை"]
+        },
+        "punishment": "death penalty or life imprisonment and fine",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_attempt_murder_002",
+      "question": {
+        "en": "What counts as 'Attempt to Murder'?",
+        "hi": "हत्या के प्रयास का क्या मतलब है?",
+        "ta": "கொலை முயற்சி என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Attempt to Murder (IPC 307 / BNS 109): If you do an act with the intent to kill, but the person survives, you can face up to 10 years or life in jail.",
+        "hi": "हत्या का प्रयास (IPC 307 / BNS 109): यदि आप मारने की नीयत से कोई कार्य करते हैं और व्यक्ति बच जाता है, तो 10 साल या आजीवन कारावास हो सकता है।",
+        "ta": "கொலை முயற்சி (IPC 307 / BNS 109): கொல்லும் நோக்கத்துடன் ஒரு செயலைச் செய்து, அந்த நபர் உயிர் பிழைத்தால், 10 ஆண்டுகள் அல்லது ஆயுள் தண்டனை விதிக்கப்படலாம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "307",
+          "bns": "109"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["attempt to murder", "intent to kill", "307", "109"],
+          "hi": ["हत्या का प्रयास", "मारने की नीयत"],
+          "ta": ["கொலை முயற்சி", "கொல்லும் நோக்கம்"]
+        },
+        "punishment": "up to 10 years or life imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_dowry_death_003",
+      "question": {
+        "en": "What is the law against Dowry Death?",
+        "hi": "दहेज मृत्यु के खिलाफ क्या कानून है?",
+        "ta": "வரதட்சணை மரணம் குறித்த சட்டம் என்ன?"
+      },
+      "answer": {
+        "en": "Dowry Death (IPC 304B / BNS 80): If a woman dies within 7 years of marriage due to harassment for dowry, it is a crime with a minimum 7-year sentence.",
+        "hi": "दहेज मृत्यु (IPC 304B / BNS 80): यदि शादी के 7 साल के भीतर दहेज के लिए प्रताड़ना के कारण महिला की मृत्यु होती है, तो यह न्यूनतम 7 साल की सजा वाला अपराध है।",
+        "ta": "வரதட்சணை மரணம் (IPC 304B / BNS 80): திருமணமான 7 ஆண்டுகளுக்குள் வரதட்சணை கொடுமையால் பெண் இறந்தால், அது குற்றம். இதற்கு குறைந்தது 7 ஆண்டுகள் தண்டனை உண்டு."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "women_protection",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "304B",
+          "bns": "80"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["dowry death", "harassment", "marriage", "304B", "80"],
+          "hi": ["दहेज मृत्यु", "प्रताड़ना", "शादी"],
+          "ta": ["வரதட்சணை மரணம்", "கொடுமை", "திருமணம்"]
+        },
+        "punishment": "minimum 7 years imprisonment",
+        "related_sections": ["498A", "306"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_abetment_suicide_004",
+      "question": {
+        "en": "Can I be punished for driving someone to suicide?",
+        "hi": "क्या किसी को आत्महत्या के लिए उकसाना अपराध है?",
+        "ta": "ஒருவரை தற்கொலைக்குத் தூண்டுவது குற்றமா?"
+      },
+      "answer": {
+        "en": "Abetment of Suicide (IPC 306 / BNS 108): Yes, if you instigate or help someone commit suicide, you can face up to 10 years in prison.",
+        "hi": "आत्महत्या के लिए उकसाना (IPC 306 / BNS 108): हाँ, यदि आप किसी को आत्महत्या के लिए उकसाते हैं, तो आपको 10 साल तक की जेल हो सकती है।",
+        "ta": "தற்கொலைக்குத் தூண்டுதல் (IPC 306 / BNS 108): ஆம், ஒருவரை தற்கொலைக்குத் தூண்டினால் 10 ஆண்டுகள் வரை சிறைத்தண்டனை கிடைக்கலாம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "306",
+          "bns": "108"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["suicide", "abetment", "instigate", "306", "108"],
+          "hi": ["आत्महत्या", "उकसाना"],
+          "ta": ["தற்கொலை", "தூண்டுதல்"]
+        },
+        "punishment": "up to 10 years imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_death_negligence_005",
+      "question": {
+        "en": "What happens if someone causes death by negligence (like an accident)?",
+        "hi": "लापरवाही से मौत (जैसे दुर्घटना) होने पर क्या होता है?",
+        "ta": "கவனக்குறைவால் மரணம் ஏற்படுத்தினால் என்ன நடக்கும்?"
+      },
+      "answer": {
+        "en": "Death by Negligence (IPC 304A / BNS 106): Causing death by a rash or negligent act is a crime. (Note: BNS 106 has increased penalties for hit-and-run).",
+        "hi": "लापरवाही से मौत (IPC 304A / BNS 106): उतावलेपन या लापरवाही से किसी की जान लेना अपराध है।",
+        "ta": "கவனக்குறைவால் மரணம் (IPC 304A / BNS 106): அஜாக்கிரதையாகச் செயல்பட்டு மரணத்தை ஏற்படுத்தினால் அது தண்டனைக்குரிய குற்றமாகும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "304A",
+          "bns": "106"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["negligence", "accident", "rash act", "304A", "106", "hit-and-run"],
+          "hi": ["लापरवाही", "दुर्घटना"],
+          "ta": ["கவனக்குறைவு", "விபத்து"]
+        },
+        "punishment": "imprisonment and fine (increased for hit-and-run under BNS)",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium",
+        "important_note": "BNS 106 has increased penalties for hit-and-run cases"
+      }
+    },
+    {
+      "id": "faq_theft_006",
+      "question": {
+        "en": "Someone stole my phone. Which section applies?",
+        "hi": "किसी ने मेरा फोन चुरा लिया। कौन सी धारा लगेगी?",
+        "ta": "யாரோ என் போனை திருடிவிட்டார்கள். எந்தப் பிரிவு பொருந்தும்?"
+      },
+      "answer": {
+        "en": "Theft (IPC 378/379 / BNS 303): Taking movable property without consent. Punishable by up to 3 years in jail.",
+        "hi": "चोरी (IPC 378/379 / BNS 303): बिना अनुमति के संपत्ति लेना। इसमें 3 साल तक की जेल हो सकती है।",
+        "ta": "திருட்டு (IPC 378/379 / BNS 303): அனுமதியின்றி ஒருவரது பொருளை எடுப்பது குற்றம். இதற்கு 3 ஆண்டுகள் வரை சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "property_offenses",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "378/379",
+          "bns": "303"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["theft", "stolen", "phone", "property", "378", "379", "303"],
+          "hi": ["चोरी", "फोन"],
+          "ta": ["திருட்டு", "போன்"]
+        },
+        "punishment": "up to 3 years imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium"
+      }
+    },
+    {
+      "id": "faq_cheating_007",
+      "question": {
+        "en": "Someone cheated me in a business deal. Is it a crime?",
+        "hi": "किसी ने व्यापार में मुझे धोखा दिया। क्या यह अपराध है?",
+        "ta": "தொழிலில் ஒருவர் என்னை ஏமாற்றிவிட்டார். இது குற்றமா?"
+      },
+      "answer": {
+        "en": "Cheating (IPC 415/420 / BNS 318): Yes, deceiving someone to deliver property or money is cheating, punishable by up to 7 years.",
+        "hi": "धोखाधड़ी (IPC 415/420 / BNS 318): हाँ, किसी को झांसा देकर संपत्ति या पैसा लेना धोखाधड़ी है, जिसमें 7 साल तक की सजा है।",
+        "ta": "ஏமாற்றுதல் (IPC 415/420 / BNS 318): ஆம், ஒருவரை ஏமாற்றி பணம் அல்லது சொத்தைப் பறிப்பது குற்றம். இதற்கு 7 ஆண்டுகள் வரை சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "fraud",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "415/420",
+          "bns": "318"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["cheating", "fraud", "business", "deceive", "420", "318"],
+          "hi": ["धोखाधड़ी", "व्यापार"],
+          "ta": ["ஏமாற்றுதல்", "தொழில்"]
+        },
+        "punishment": "up to 7 years imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_extortion_008",
+      "question": {
+        "en": "What is the law against 'Extortion'?",
+        "hi": "जबरन वसूली (Extortion) के खिलाफ क्या कानून है?",
+        "ta": "மிரட்டிப் பணம் பறித்தல் குறித்த சட்டம் என்ன?"
+      },
+      "answer": {
+        "en": "Extortion (IPC 383 / BNS 308): Forcing someone to give money or property by threatening them with injury is a crime.",
+        "hi": "जबरन वसूली (IPC 383 / BNS 308): किसी को डरा-धमकाकर पैसा या संपत्ति वसूलना अपराध है।",
+        "ta": "பணம் பறித்தல் (IPC 383 / BNS 308): ஒருவரை காயப்படுத்துவதாக மிரட்டி பணம் அல்லது சொத்தைப் பறிப்பது குற்றமாகும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "property_offenses",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "383",
+          "bns": "308"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["extortion", "threat", "force", "money", "383", "308"],
+          "hi": ["जबरन वसूली", "धमकी"],
+          "ta": ["மிரட்டல்", "பணம் பறித்தல்"]
+        },
+        "punishment": "imprisonment and fine",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_498a_009",
+      "question": {
+        "en": "What is Section 498A about?",
+        "hi": "धारा 498A किस बारे में है?",
+        "ta": "பிரிவு 498A எதைப் பற்றியது?"
+      },
+      "answer": {
+        "en": "Cruelty by Husband (IPC 498A / BNS 85): It protects women from mental or physical cruelty by their husband or his relatives.",
+        "hi": "पति द्वारा क्रूरता (IPC 498A / BNS 85): यह महिलाओं को उनके पति या रिश्तेदारों द्वारा की जाने वाली मानसिक या शारीरिक क्रूरता से बचाता है।",
+        "ta": "கணவன் கொடுமை (IPC 498A / BNS 85): கணவன் அல்லது அவரது உறவினர்கள் பெண்ணை மன ரீதியாகவோ உடல் ரீதியாகவோ கொடுமைப்படுத்துவதிலிருந்து இது பாதுகாக்கிறது."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "women_protection",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "498A",
+          "bns": "85"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["cruelty", "husband", "women protection", "498A", "85"],
+          "hi": ["क्रूरता", "पति", "महिला संरक्षण"],
+          "ta": ["கொடுமை", "கணவன்", "பெண் பாதுகாப்பு"]
+        },
+        "punishment": "imprisonment up to 3 years and fine",
+        "related_sections": ["304B", "406"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_modesty_010",
+      "question": {
+        "en": "Is it a crime to insult a woman's modesty?",
+        "hi": "क्या किसी महिला की गरिमा का अपमान करना अपराध है?",
+        "ta": "ஒரு பெண்ணின் கண்ணியத்தை அவமதிப்பது குற்றமா?"
+      },
+      "answer": {
+        "en": "Outraging Modesty (IPC 354 / BNS 74): Yes, using force or assault to insult a woman's modesty is a serious crime.",
+        "hi": "महिला की गरिमा का अपमान (IPC 354 / BNS 74): हाँ, किसी महिला की लज्जा भंग करने के इरादे से हमला या बल प्रयोग करना गंभीर अपराध है।",
+        "ta": "கண்ணியத்திற்குப் பங்கம் (IPC 354 / BNS 74): ஆம், ஒரு பெண்ணின் கண்ணியத்தைக் குலைக்கும் வகையில் செயல்படுவது பெரும் குற்றமாகும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "women_protection",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "354",
+          "bns": "74"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["modesty", "women", "assault", "354", "74"],
+          "hi": ["गरिमा", "महिला", "हमला"],
+          "ta": ["கண்ணியம்", "பெண்", "தாக்குதல்"]
+        },
+        "punishment": "imprisonment and fine",
+        "related_sections": ["375", "376", "509"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_defamation_011",
+      "question": {
+        "en": "Can I sue someone for Defamation if they lie about me?",
+        "hi": "अगर कोई मेरे बारे में झूठ बोलता है, तो क्या मैं मानहानि का केस कर सकता हूँ?",
+        "ta": "யாராவது என்னைப் பற்றி பொய் கூறினால் அவதூறு வழக்கு தொடரலாமா?"
+      },
+      "answer": {
+        "en": "Defamation (IPC 499/500 / BNS 356): Yes, if someone damages your reputation by spreading lies, you can file a case for defamation.",
+        "hi": "मानहानि (IPC 499/500 / BNS 356): हाँ, यदि कोई झूठ फैलाकर आपकी प्रतिष्ठा को नुकसान पहुंचाता है, तो आप मानहानि का मुकदमा कर सकते हैं।",
+        "ta": "அவதூறு (IPC 499/500 / BNS 356): ஆம், பொய்களைப் பரப்பி உங்கள் நற்பெயரைக் கெடுத்தால் அவர்கள் மீது அவதூறு வழக்கு தொடரலாம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "defamation",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "499/500",
+          "bns": "356"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["defamation", "lies", "reputation", "499", "500", "356"],
+          "hi": ["मानहानि", "झूठ", "प्रतिष्ठा"],
+          "ta": ["அவதூறு", "பொய்", "நற்பெயர்"]
+        },
+        "punishment": "imprisonment up to 2 years or fine or both",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium",
+        "important_note": "Defamation is a bailable offense requiring court complaint"
+      }
+    },
+    {
+      "id": "faq_self_defence_012",
+      "question": {
+        "en": "Do I have a right to defend myself physically?",
+        "hi": "क्या मुझे शारीरिक रूप से अपनी रक्षा करने का अधिकार है?",
+        "ta": "என்னைத் தற்காத்துக் கொள்ள எனக்கு உரிமை உண்டா?"
+      },
+      "answer": {
+        "en": "Private Defence (IPC 96-106 / BNS 34-44): Yes, the law allows you to use reasonable force to protect your body or property from a crime.",
+        "hi": "निजी प्रतिरक्षा (IPC 96-106 / BNS 34-44): हाँ, कानून आपको अपने शरीर या संपत्ति की रक्षा के लिए उचित बल प्रयोग करने की अनुमति देता है।",
+        "ta": "தற்காப்பு உரிமை (IPC 96-106 / BNS 34-44): ஆம், உங்களையோ உங்கள் சொத்தையோ காப்பாற்றிக் கொள்ள நியாயமான பலத்தைப் பயன்படுத்த சட்டம் அனுமதிக்கிறது."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "self_defence",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "96-106",
+          "bns": "34-44"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["self defence", "private defence", "reasonable force", "96", "106", "34", "44"],
+          "hi": ["निजी प्रतिरक्षा", "आत्मरक्षा"],
+          "ta": ["தற்காப்பு", "நியாயமான பலம்"]
+        },
+        "punishment": "N/A (right, not offense)",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "N/A",
+        "important_note": "Force must be reasonable and proportionate to the threat"
+      }
+    }
+  ]
+}
+{
+  "category": "criminal_procedure",
+  "source": "Bharatiya Nagarik Suraksha Sanhita & Code of Criminal Procedure",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 6,
+  "faqs": [
+    {
+      "id": "faq_crpc_anticipatory_bail_001",
+      "question": {
+        "en": "I am afraid of being arrested for a false case. Can I get bail early?",
+        "hi": "मुझे झूठे केस में गिरफ्तारी का डर है। क्या मुझे पहले जमानत मिल सकती है?",
+        "ta": "பொய் வழக்கில் கைது செய்யப்படுவேன் என பயமாக இருக்கிறது. முன்னதாகவே ஜாமீன் பெற முடியுமா?"
+      },
+      "answer": {
+        "en": "Anticipatory Bail (BNSS 482 / CrPC 438): Yes, you can apply for bail before arrest through the Sessions Court or High Court if you anticipate a false arrest.",
+        "hi": "अग्रिम जमानत (BNSS 482 / CrPC 438): हाँ, गिरफ्तारी से पहले आप सत्र न्यायालय या उच्च न्यायालय में 'अग्रिम जमानत' के लिए आवेदन कर सकते हैं।",
+        "ta": "முன்பிணை (BNSS 482 / CrPC 438): ஆம், கைது செய்யப்படுவதற்கு முன்பே நீங்கள் நீதிமன்றத்தில் 'முன்பிணை' விண்ணப்பித்து ஜாமீன் பெறலாம்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "bail",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "438",
+          "bnss": "482"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["anticipatory bail", "false case", "pre-arrest", "438", "482"],
+          "hi": ["अग्रिम जमानत", "झूठा केस", "गिरफ्तारी"],
+          "ta": ["முன்பிணை", "பொய் வழக்கு", "கைது"]
+        },
+        "court_type": "Sessions Court or High Court",
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_crpc_24hour_rule_002",
+      "question": {
+        "en": "How long can the police keep me in the station after arrest?",
+        "hi": "गिरफ्तारी के बाद पुलिस मुझे कितनी देर थाने में रख सकती है?",
+        "ta": "கைது செய்த பிறகு போலீசார் என்னை எவ்வளவு நேரம் ஸ்டேஷனில் வைத்திருக்க முடியும்?"
+      },
+      "answer": {
+        "en": "24-Hour Rule (BNSS 58 / CrPC 57): The police MUST produce you before a Magistrate within 24 hours of arrest (excluding travel time).",
+        "hi": "24 घंटे का नियम (BNSS 58 / CrPC 57): पुलिस को गिरफ्तारी के 24 घंटे के भीतर आपको मजिस्ट्रेट के सामने पेश करना अनिवार्य है।",
+        "ta": "24 மணிநேர விதி (BNSS 58 / CrPC 57): கைது செய்யப்பட்ட 24 மணிநேரத்திற்குள் போலீசார் உங்களை நீதிமன்றத்தில் ஆஜர்படுத்த வேண்டும்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "arrest_rights",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "57",
+          "bnss": "58"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["24 hours", "arrest", "magistrate", "police custody", "57", "58"],
+          "hi": ["24 घंटे", "गिरफ्तारी", "मजिस्ट्रेट"],
+          "ta": ["24 மணிநேரம்", "கைது", "நீதிபதி"]
+        },
+        "time_limit": "24 hours (excluding travel time)",
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "high",
+        "important_note": "Travel time is excluded from the 24-hour limit"
+      }
+    },
+    {
+      "id": "faq_crpc_fir_refusal_003",
+      "question": {
+        "en": "The police are refusing to file my FIR. What can I do?",
+        "hi": "पुलिस मेरी FIR दर्ज नहीं कर रही है। मैं क्या करूँ?",
+        "ta": "போலீசார் எனது புகாரைப் பதிவு செய்ய மறுக்கிறார்கள். நான் என்ன செய்வது?"
+      },
+      "answer": {
+        "en": "FIR (BNSS 173 / CrPC 154): You can send your complaint to the Superintendent of Police (SP) by post. Under BNSS, you can also file an e-FIR or a Zero FIR at any station.",
+        "hi": "FIR (BNSS 173 / CrPC 154): आप अपनी शिकायत डाक द्वारा एसपी (SP) को भेज सकते हैं। नए कानून (BNSS) के तहत आप ई-एफआईआर (e-FIR) भी दर्ज कर सकते हैं।",
+        "ta": "FIR (BNSS 173 / CrPC 154): உங்கள் புகாரை எஸ்.பி-க்கு (SP) தபால் மூலம் அனுப்பலாம். புதிய சட்டப்படி, நீங்கள் ஆன்லைன் (e-FIR) மூலமும் புகார் அளிக்கலாம்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "fir_filing",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "154",
+          "bnss": "173"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["FIR", "police refusal", "complaint", "SP", "e-FIR", "zero FIR", "154", "173"],
+          "hi": ["एफआईआर", "पुलिस", "शिकायत", "एसपी"],
+          "ta": ["FIR", "போலீஸ்", "புகார்", "எஸ்பி"]
+        },
+        "alternative_options": ["Send to SP by post", "File e-FIR online", "Zero FIR at any station"],
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "medium"
+      }
+    },
+    {
+      "id": "faq_crpc_warrant_004",
+      "question": {
+        "en": "Does the police need a warrant to arrest me?",
+        "hi": "क्या पुलिस को मुझे गिरफ्तार करने के लिए वारंट की जरूरत है?",
+        "ta": "என்னை கைது செய்ய போலீசாருக்கு வாரண்ட் தேவையா?"
+      },
+      "answer": {
+        "en": "Arrest (BNSS 35 / CrPC 41): For serious (cognizable) crimes like theft or assault, police can arrest without a warrant. For minor crimes, they need a Magistrate's order.",
+        "hi": "गिरफ्तारी (BNSS 35 / CrPC 41): गंभीर अपराधों (जैसे चोरी या हत्या) के लिए पुलिस बिना वारंट के गिरफ्तार कर सकती है। छोटे अपराधों के लिए वारंट जरूरी है।",
+        "ta": "கைது (BNSS 35 / CrPC 41): திருட்டு அல்லது கொலை போன்ற பெரிய குற்றங்களுக்கு வாரண்ட் இன்றி கைது செய்யலாம். சிறிய குற்றங்களுக்கு நீதிமன்ற உத்தரவு தேவை."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "arrest_rules",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "41",
+          "bnss": "35"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["warrant", "arrest", "cognizable", "non-cognizable", "41", "35"],
+          "hi": ["वारंट", "गिरफ्तारी", "संज्ञेय"],
+          "ta": ["வாரண்ட்", "கைது", "பெரிய குற்றம்"]
+        },
+        "arrest_types": {
+          "cognizable": "No warrant needed",
+          "non_cognizable": "Warrant required"
+        },
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_crpc_maintenance_005",
+      "question": {
+        "en": "Can a wife or parents claim monthly expenses from a person?",
+        "hi": "क्या पत्नी या माता-पिता भरण-पोषण के लिए पैसे मांग सकते हैं?",
+        "ta": "மனைவி அல்லது பெற்றோர் ஒருவரிடம் மாதாந்திர பராமரிப்பு செலவு கேட்க முடியுமா?"
+      },
+      "answer": {
+        "en": "Maintenance (BNSS 144 / CrPC 125): Yes, a wife, children, or parents who cannot support themselves can claim monthly maintenance through the court.",
+        "hi": "भरण-पोषण (BNSS 144 / CrPC 125): हाँ, पत्नी, बच्चे या माता-पिता जो अपना खर्च नहीं उठा सकते, वे अदालत के माध्यम से मासिक खर्चे की मांग कर सकते हैं।",
+        "ta": "பராமரிப்பு (BNSS 144 / CrPC 125): ஆம், தங்களை பராமரிக்க வசதி இல்லாத மனைவி, குழந்தைகள் அல்லது பெற்றோர் நீதிமன்றம் மூலம் மாதாந்திர பணம் கோரலாம்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "maintenance",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "125",
+          "bnss": "144"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["maintenance", "wife", "parents", "children", "monthly expenses", "125", "144"],
+          "hi": ["भरण-पोषण", "पत्नी", "माता-पिता", "बच्चे"],
+          "ta": ["பராமரிப்பு", "மனைவி", "பெற்றோர்", "குழந்தைகள்"]
+        },
+        "eligible_persons": ["wife", "children", "parents"],
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "medium"
+      }
+    }
+  ]
+}
+{
+  "category": "cyber_crime",
+  "source": "Information Technology Act, 2000",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 5,
+  "faqs": [
+    {
+      "id": "faq_it_hacking_001",
+      "question": {
+        "en": "My social media account was hacked. Is it a crime?",
+        "hi": "क्या मेरा सोशल मीडिया अकाउंट हैक होना अपराध है?",
+        "ta": "எனது சமூக ஊடகக் கணக்கு ஹேக் செய்யப்பட்டுள்ளது. இது குற்றமா?"
+      },
+      "answer": {
+        "en": "Hacking (IT Act Section 66): Yes, unauthorized access to someone's account is a crime punishable by up to 3 years imprisonment and fine.",
+        "hi": "हैकिंग (आईटी अधिनियम धारा 66): हाँ, किसी के अकाउंट में अनधिकृत प्रवेश अपराध है, जिसमें 3 साल तक की जेल हो सकती है।",
+        "ta": "ஹேக்கிங் (IT சட்டம் பிரிவு 66): ஆம், அனுமதியின்றி கணக்கை அணுகுவது குற்றம். இதற்கு 3 ஆண்டுகள் வரை சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "hacking",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["hacking", "social media", "unauthorized access", "66"],
+          "hi": ["हैकिंग", "सोशल मीडिया", "अनधिकृत"],
+          "ta": ["ஹேக்கிங்", "சமூக ஊடகம்", "அனுமதியின்றி"]
+        },
+        "punishment": "up to 3 years imprisonment and fine",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_it_password_theft_002",
+      "question": {
+        "en": "Someone is using my password or OTP to steal money. What can I do?",
+        "hi": "कोई मेरे पासवर्ड का इस्तेमाल करके पैसे चुरा रहा है। मैं क्या करूँ?",
+        "ta": "யாரோ எனது கடவுச்சொல்லைப் பயன்படுத்தி பணம் திருடுகிறார்கள். நான் என்ன செய்வது?"
+      },
+      "answer": {
+        "en": "Identity Theft (IT Act Section 66C): Using someone's password to steal money is identity theft, punishable by up to 3 years imprisonment and fine up to ₹1 lakh.",
+        "hi": "पहचान की चोरी (आईटी अधिनियम धारा 66C): किसी के पासवर्ड का उपयोग करके पैसे चुराना अपराध है, जिसमें 3 साल की जेल और ₹1 लाख तक जुर्माना हो सकता है।",
+        "ta": "அடையாளத் திருட்டு (IT சட்டம் பிரிவு 66C): கடவுச்சொல்லைப் பயன்படுத்தி பணம் திருடுவது குற்றம். இதற்கு 3 ஆண்டுகள் சிறை மற்றும் ₹1 லட்சம் வரை அபராதம் உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "identity_theft",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66C"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["identity theft", "password", "OTP", "financial fraud", "66C"],
+          "hi": ["पहचान की चोरी", "पासवर्ड", "ओटीपी"],
+          "ta": ["அடையாளத் திருட்டு", "கடவுச்சொல்", "OTP"]
+        },
+        "punishment": "up to 3 years imprisonment and fine up to ₹1 lakh",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_it_impersonation_003",
+      "question": {
+        "en": "Someone is pretending to be me or my bank online to cheat people.",
+        "hi": "कोई ऑनलाइन मेरी पहचान बताकर ठगी कर रहा है। क्या यह जुर्म है?",
+        "ta": "ஒருவர் என்னைப்போல நடித்து ஆன்லைனில் ஏமாற்றுகிறார். இது சட்டப்படி குற்றமா?"
+      },
+      "answer": {
+        "en": "Cheating by Personation (IT Act Section 66D): Yes, impersonating someone online to cheat is a crime punishable by up to 3 years imprisonment and fine.",
+        "hi": "छद्म रूप धारण कर धोखाधड़ी (आईटी अधिनियम धारा 66D): हाँ, किसी की पहचान बनाकर ऑनलाइन ठगी करना अपराध है, जिसमें 3 साल की जेल हो सकती है।",
+        "ta": "ஆள்மாறாட்டம் மூலம் மோசடி (IT சட்டம் பிரிவு 66D): ஆம், ஆன்லைனில் யாரோ போல் நடித்து ஏமாற்றுவது குற்றம். இதற்கு 3 ஆண்டுகள் சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "impersonation",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66D"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["impersonation", "fake identity", "cheating", "66D"],
+          "hi": ["छद्म रूप", "नकली पहचान", "धोखाधड़ी"],
+          "ta": ["ஆள்மாறாட்டம்", "போலி அடையாளம்", "மோசடி"]
+        },
+        "punishment": "up to 3 years imprisonment and fine",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_it_privacy_violation_004",
+      "question": {
+        "en": "Someone shared my private photos without my permission. Can I report them?",
+        "hi": "किसी ने मेरी अनुमति के बिना मेरी प्राइवेट फोटो शेयर की है। क्या मैं रिपोर्ट कर सकता हूँ?",
+        "ta": "எனது அனுமதி இல்லாமல் யாரோ எனது புகைப்படங்களைப் பகிர்ந்துள்ளனர். புகார் அளிக்கலாமா?"
+      },
+      "answer": {
+        "en": "Privacy Violation (IT Act Section 66E): Yes, capturing or sharing someone's private images without consent is a crime punishable by up to 3 years imprisonment or fine up to ₹2 lakh.",
+        "hi": "गोपनीयता का उल्लंघन (आईटी अधिनियम धारा 66E): हाँ, किसी की निजी तस्वीर बिना अनुमति के शेयर करना अपराध है, जिसमें 3 साल की जेल या ₹2 लाख तक जुर्माना हो सकता है।",
+        "ta": "தனியுரிமை மீறல் (IT சட்டம் பிரிவு 66E): ஆம், அனுமதியின்றி தனிப்பட்ட புகைப்படங்களைப் பகிர்வது குற்றம். இதற்கு 3 ஆண்டுகள் சிறை அல்லது ₹2 லட்சம் வரை அபராதம் உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "privacy_violation",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66E"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["privacy", "private photos", "consent", "66E"],
+          "hi": ["गोपनीयता", "निजी फोटो", "अनुमति"],
+          "ta": ["தனியுரிமை", "தனிப்பட்ட புகைப்படம்", "அனுமதி"]
+        },
+        "punishment": "up to 3 years imprisonment or fine up to ₹2 lakh",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+   {
+      "id": "faq_it_data_breach_005",
+      "question": {
+        "en": "My personal data was leaked by a company due to their negligence. Can I get money?",
+        "hi": "एक कंपनी ने लापरवाही से मेरा डेटा लीक कर दिया। क्या मैं मुआवज़ा मांग सकता हूँ?",
+        "ta": "ஒரு நிறுவனம் எனது தகவல்களை கசியவிட்டுள்ளது. நான் இழப்பீடு கேட்கலாமா?"
+      },
+      "answer": {
+        "en": "Data Protection (IT Act Section 43A): Yes, if a company fails to protect your sensitive personal data, you can claim compensation for negligence.",
+        "hi": "डेटा संरक्षण (आईटी अधिनियम धारा 43A): हाँ, यदि कोई कंपनी आपके संवेदनशील डेटा की सुरक्षा में विफल रहती है, तो आप लापरवाही के लिए मुआवजे की मांग कर सकते हैं।",
+        "ta": "தரவு பாதுகாப்பு (IT சட்டம் பிரிவு 43A): ஆம், ஒரு நிறுவனம் உங்கள் முக்கியமான தகவல்களைப் பாதுகாக்கத் தவறினால், நீங்கள் இழப்பீடு கோரலாம்."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "data_breach",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "43A"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["data breach", "data leak", "compensation", "negligence", "43A"],
+          "hi": ["डेटा लीक", "मुआवज़ा", "लापरवाही"],
+          "ta": ["தரவு கசிவு", "இழப்பீடு", "அலட்சியம்"]
+        },
+        "remedy": "Compensation for negligence",
+        "portal": "cybercrime.gov.in",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    }
+  ]
+}
+{
+  "category": "contract_law",
+  "source": "Indian Contract Act, 1872",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 7,
+  "faqs": [
+    {
+      "id": "faq_contract_essentials_001",
+      "question": {
+        "en": "What makes an agreement a legal contract?",
+        "hi": "एक समझौता कानूनी अनुबंध (Contract) कब बनता है?",
+        "ta": "ஒப்பந்தம் சட்டப்பூர்வமாக செல்லுபடியாக என்ன தேவை?"
+      },
+      "answer": {
+        "en": "Essential Elements (Sec 10): An agreement is a contract if it has: Free Consent, Competent Parties (Adults/Sound Mind), Lawful Consideration (Price), and a Lawful Object.",
+        "hi": "आवश्यक तत्व (धारा 10): एक समझौता अनुबंध तब है जब वह स्वतंत्र सहमति, सक्षम पक्ष, कानूनी प्रतिफल और कानूनी उद्देश्य के साथ किया गया हो।",
+        "ta": "அத்தியாவசிய கூறுகள் (பிரிவு 10): ஒரு ஒப்பந்தம் செல்லுபடியாக இரு தரப்பினரின் சுதந்திரமான சம்மதம், தகுதி, சட்டப்பூர்வமான நோக்கம் மற்றும் மறுபயன் ஆகியவை அவசியம்."
+      },
+      "metadata": {
+        "category": "contract_law",
+        "subcategory": "contract_essentials",
+        "act": "Indian Contract Act, 1872",
+        "sections": {
+          "contract_act": "10"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["contract", "agreement", "consent", "consideration", "10"],
+          "hi": ["अनुबंध", "समझौता", "सहमति", "प्रतिफल"],
+          "ta": ["ஒப்பந்தம்", "உடன்பாடு", "சம்மதம்"]
+        },
+        "essential_elements": ["free consent", "competent parties", "lawful consideration", "lawful object"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium"
+      }
+    },
+    {
+      "id": "faq_contract_minor_002",
+      "question": {
+        "en": "Can a minor (under 18) sign a contract?",
+        "hi": "क्या कोई नाबालिग (18 से कम) अनुबंध पर हस्ताक्षर कर सकता है?",
+        "ta": "18 வயத
+1768560794228_image.png
+1768560864053_WhatsApp Image 20260116 at 10.39.28 AM.jpeg
+Legalagent features
+-Jurisdiction-aware legal answering
+-confi dence score
+-multilanguage(tamil,eng,hindi)
+-documentation analysis
+-pdf or ppt generations
+-notifi cation about case update
+-lawyer recommendations
+-multilevel architecture model
+-cyber complaints registrations
+-cost estimation model
+-no reveal of personal data to llms
+-mcp(model contact protocols)-email,slack
+
+These are the features of our legal agent chatbot
+
+The first picture is what i have done in the proposed solution slide, but they have said, we have to make the features sound like solutions. the second picture is an example.
+
+Now i want to do only minimal changes in my slide because i have ut a lot of effort,  but i also want the purpose to be solved., (making it look like solutions).
+
+so explain the second slide ot me and tell me hpw i can redesign my slide minimally
+
+Show more
+Jan 16
+Looking at both slides, I can explain the key difference and suggest minimal changes:
+
+Understanding the Second Slide's Approach
+The second slide frames everything as problem → solution pairs:
+
+Problem Statement (left box): Lists actual pain points that users face
+Proposed Solution (right box): Shows how their features directly solve each problem
+For example:
+
+Problem: "Scattered Data" → Solution: "Unified Hub"
+Problem: "Weak Connection" → Solution: "AI Bridges"
+Minimal Changes for Your Slide
+Since you want to keep your visual structure, here's what you can do with minimal redesign:
+
+Option 1: Add Problem Context (Easiest)
+Keep your two-column layout but add a thin subtitle or small text above each feature showing what problem it solves:
+
+Software based features:
+
+MCP integrations → "Seamless workflow integration"
+Displays confidence scores → "Builds user trust through transparency"
+Cyber complaint → "Simplifies cybercrime reporting"
+Legal based features:
+
+Jurisdiction-aware answers → "Eliminates wrong legal advice"
+Lawyer recommendations → "Connects users to right experts"
+PDF generation → "Automates legal documentation"
+Option 2: Reframe Feature Names (Medium Effort)
+Change your feature labels to sound more solution-oriented:
+
+Instead of: "Displays confidence scores for each fact-checked answer" Change to: "Trust-building transparency system"
+
+Instead of: "Answers are given jurisdiction aware" Change to: "Location-specific legal guidance"
+
+Option 3: Add a "Problems Solved" Bar (Minimal Addition)
+Add a single line at the top of your slide: "Solving: Legal confusion • Wrong jurisdiction advice • Privacy concerns • High consultation costs • Language barriers"
+
+My Recommendation
+Go with Option 1 + slight rewording. Keep your exact layout but:
+
+Add tiny problem labels above each feature (in smaller, lighter text)
+Make feature names sound more active/solution-like
+For example, your "Notifies on a case update" becomes:
+
+Problem tag: "Missed court dates"
+Solution: "Real-time case tracking alerts"
+This requires minimal visual redesign while achieving the "features as solutions" goal they're asking for.
+
+Would you like me to rewrite all your features in this format?
+
+Give me a nice idea to work with a problem and a green tick icon
+
+Jan 16
+Here's a creative visual approach that works perfectly with your existing slide:
+
+The Problem → Solution Toggle Design
+Visual Concept:
+Add a small red X icon or red warning triangle next to each feature that transforms into a green checkmark when you explain it.
+
+Implementation for Your Slide:
+Layout idea:
+
+❌ Users unsure about legal accuracy
+   ✅ Confidence scores for each answer
+
+❌ Wrong state/country laws applied  
+   ✅ Jurisdiction-aware responses
+
+❌ Privacy fears with AI chatbots
+   ✅ Personal data never shared with LLMs
+Minimal Design Integration:
+Option A: Subtitle Approach (Easiest) Keep your icons and boxes exactly as they are, but add small text:
+
+[Your existing icon]
+Displays confidence scores
+━━━━━━━━━━━━━━━━━━
+❌ Unreliable legal advice
+✅ Builds user trust
+Option B: Hover/Layered Effect
+
+Background: Faded red X with the problem statement
+Foreground: Your colorful icon with feature name
+Green checkmark in corner indicating "solved"
+Option C: Before/After Split (My favorite for minimal change) Add a thin horizontal banner at the very top of your slide:
+
+┌─────────────────────────────────────────────────┐
+│ ❌ Traditional Problems  →  ✅ Our Solutions    │
+└─────────────────────────────────────────────────┘
+Then under each feature box, add tiny problem text in red with X, and the feature itself represents the ✅ solution.
+
+Example for YOUR Slide:
+Software Features Section:
+
+[MCP Integration Icon]
+MCP Integrations
+❌ Manual work across platforms
+✅ Auto-sync with Gmail, Slack
+
+[Confidence Score Icon]  
+Confidence Scores
+❌ Uncertain legal guidance
+✅ Fact-checked transparency
+Cleanest Minimal Approach:
+Keep everything identical, but add just ONE visual element:
+
+At the top of each feature box, place a small green checkmark badge (like a stamp) and frame each feature description as:
+
+"Solves: [problem]" or "✓ Eliminates: [problem]"
+
+Example:
+
+✓ MCP Integrations
+  Eliminates: Disconnected workflows
+Would you like me to rewrite all your features in one of these formats? Which visual style appeals to you most?
+
+Ok, for all the features i mentioned, give a problem or a pain piont wrt that
+
+Jan 16
+Here are problem/pain points for each of your legal agent features:
+
+Software-Based Features
+1. MCP integrations (Gmail, Slack)
+Problem: Users waste time switching between multiple platforms to track legal updates, consultations, and documents.
+
+2. Displays confidence scores for each fact-checked answer
+Problem: Users can't trust AI-generated legal advice without knowing how reliable the information is.
+
+3. Cyber complaint registration
+Problem: Cybercrime victims struggle with complex reporting processes and don't know where to file complaints.
+
+4. Notifies on case update
+Problem: Clients miss critical court dates, filing deadlines, and case developments due to lack of timely alerts.
+
+5. Cost estimation for hearing/consultation/entire case
+Problem: Legal costs are opaque and unpredictable, causing budget anxiety and preventing access to justice.
+
+Legal-Based Features
+6. Jurisdiction-aware answers
+Problem: Generic legal advice fails when laws vary by state/country, leading to incorrect guidance and legal mistakes.
+
+7. Lawyer recommendations based on user demand
+Problem: Finding specialized lawyers for specific cases is time-consuming and often results in poor matches.
+
+8. Analysis of handwritten contracts
+Problem: People can't quickly understand legal risks in contracts without expensive lawyer reviews.
+
+9. PDF generation of agreements/wills/contracts
+Problem: Creating legally sound documents requires hiring lawyers even for simple, standard agreements.
+
+10. Multilanguage support (English, Hindi, Tamil)
+Problem: Language barriers prevent millions from accessing legal help in their native language.
+
+11. Privacy protection - personal data not shared with LLMs
+Problem: Users fear their sensitive legal information will be leaked or misused by AI systems.
+
+12. Multilevel architecture model
+Problem: Single-tier AI systems either compromise on accuracy or become too expensive for everyday users.
+
+Bonus: How to Use These
+You can format them on your slide as:
+
+Style 1: Problem-First
+
+❌ Can't trust AI legal advice
+✅ Confidence scores for transparency
+Style 2: Pain Point Header
+
+[Icon]
+Confidence Score Display
+Solves: Unreliable AI guidance
+Style 3: Before → After
+
+Without: Risky blind trust in AI
+With: Fact-checked reliability scores
+Which style would work best with your current slide design?
+
+No, give me shorter ones, maximum 5 words each, and make it catchy
+
+Jan 16
+Here are catchy 5-word (or less) pain points for each feature:
+
+Software-Based Features
+1. MCP integrations (Gmail, Slack)
+❌ Scattered legal communications
+
+2. Displays confidence scores for each fact-checked answer
+❌ Can't trust AI advice
+
+3. Cyber complaint registration
+❌ Complex cybercrime reporting process
+
+4. Notifies on case update
+❌ Missed court dates & deadlines
+
+5. Cost estimation for hearing/consultation/entire case
+❌ Unpredictable legal fees
+
+Legal-Based Features
+6. Jurisdiction-aware answers
+❌ Wrong laws, wrong state
+
+7. Lawyer recommendations based on user demand
+❌ Finding right lawyers takes forever (Alternative: Can't find specialized lawyers)
+
+8. Analysis of handwritten contracts
+❌ Can't understand contract risks
+
+9. PDF generation of agreements/wills/contracts
+❌ Manual legal paperwork hassle
+
+10. Multilanguage support (English, Hindi, Tamil)
+❌ Language blocks legal access
+
+11. Privacy protection - personal data not shared with LLMs
+❌ AI leaks sensitive information
+
+12. Multilevel architecture model
+❌ Slow or inaccurate responses (Alternative: Either costly or unreliable)
+
+Even Catchier Alternatives:
+If you want super punchy 2-3 word versions:
+
+Workflow chaos
+Zero trust
+Reporting nightmare
+Deadline disasters
+Cost mystery
+Wrong jurisdiction
+Lawyer hunt
+Contract confusion
+Paperwork burden
+Language barriers
+Privacy risks
+Speed vs accuracy
+Which style fits your slide better? 🎯
+
+1769245805207_image.png
+1769245828048_image.png
+We ae=re selected for the hackathon, this is the technical approach and workflow. the hackathon is on feb 3 to 4. We are going to begin our work, so give me a timeline
+
+Jan 24
+🎯 Hackathon Timeline: Jan 24 → Feb 3-4
+Pre-Hackathon Preparation (Jan 24 - Feb 2)
+Week 1: Jan 24-26 (Foundation Setup - 3 days)
+Day 1 (Jan 24) - TODAY
+
+✅ Finalize tech stack confirmation
+Set up GitHub repo + project structure
+Assign roles (Frontend/Backend/AI-ML/Integration)
+Create development environment setup guide
+Deliverable: Working dev environment for all team members
+Day 2 (Jan 25)
+
+Set up basic React frontend skeleton
+Initialize Flask backend with basic routes
+Set up MongoDB + Pinecone connections
+Create Docker containers for local testing
+Deliverable: "Hello World" full-stack integration
+Day 3 (Jan 26)
+
+Implement multilingual UI (Hindi/English/Tamil switching)
+Build user authentication (JWT-based)
+Create basic chat interface
+Set up LLM API integration (test with dummy prompts)
+Deliverable: Working login + chat UI
+Week 2: Jan 27-31 (Core Features - 5 days)
+Day 4-5 (Jan 27-28) - INPUT LAYER
+
+Language detection module
+OCR integration for document scanning (Tesseract/Google Vision)
+Text normalization pipeline
+Sensitive data masking (NER for PII)
+Deliverable: Upload + process documents in 3 languages
+Day 6-7 (Jan 29-30) - CLASSIFICATION & VALIDATION
+
+Intent detection model (legal domain classifier)
+Jurisdiction identification logic
+Validation gate (safety filter for out-of-scope queries)
+RAG setup: Vector DB population with legal documents
+Deliverable: System correctly routes queries by jurisdiction
+Day 8 (Jan 31) - LLM REASONING ENGINE
+
+Integrate LLaMA/OpenAI for legal reasoning
+Prompt engineering for jurisdiction-aware responses
+Hallucination detection module
+Confidence score generation logic
+Deliverable: LLM generates answers with confidence scores
+Week 3: Feb 1-2 (Integration & Polish - 2 days)
+Day 9 (Feb 1) - OUTPUT & INTEGRATIONS
+
+PDF/PPT generation module (ReportLab/python-pptx)
+MCP integration (Gmail + Slack notifications)
+Lawyer recommendation system (basic matching algorithm)
+Cost estimation calculator
+Deliverable: End-to-end feature completion
+Day 10 (Feb 2) - FINAL TESTING
+
+Full workflow testing (all use cases)
+Bug fixes + error handling
+Performance optimization
+Prepare demo script + test cases
+Deliverable: Stable, demo-ready application
+Hackathon Days (Feb 3-4)
+Feb 3 (Day 1) - Live Development
+Morning (9 AM - 12 PM)
+
+Final feature additions based on judging criteria
+UI/UX refinements
+Add "wow factor" elements (animations, better visualizations)
+Afternoon (1 PM - 5 PM)
+
+Stress testing with multiple queries
+Prepare presentation deck
+Record demo video (backup in case of live demo issues)
+Evening (6 PM - 11 PM)
+
+Code freeze (only critical bug fixes)
+Rehearse pitch (5-10 min presentation)
+Prepare Q&A responses for judges
+Feb 4 (Day 2) - Presentation & Judging
+Morning (9 AM - 12 PM)
+
+Final deployment check
+Team presentation rehearsal
+Prepare backup plans (offline demo if internet fails)
+Afternoon (1 PM onwards)
+
+Live demo to judges
+Handle Q&A
+Networking & feedback collection
+Priority Features (Must-Have for Demo)
+Critical Path (Do First):
+✅ Multilingual chat interface
+✅ Jurisdiction-aware legal Q&A
+✅ Confidence score display
+✅ Document upload + OCR
+✅ PDF generation (legal documents)
+Nice-to-Have (If Time Permits):
+Cyber complaint automation
+MCP notifications (Slack/Gmail)
+Lawyer recommendation
+Cost estimation model
+Team Role Distribution (Suggested)
+Frontend (1-2 people):
+
+React UI, multilingual support, chat interface
+Backend (1-2 people):
+
+Flask APIs, authentication, database management
+AI/ML (1-2 people):
+
+LLM integration, RAG pipeline, confidence scoring, OCR
+Integration (1 person):
+
+MCP, notifications, PDF generation, deployment
+Daily Standup Schedule
+10 AM: Progress review + blocker discussion
+6 PM: End-of-day sync + next-day planning
+Risk Mitigation
+Backup LLM: If LLaMA fails, switch to OpenAI/Gemini
+Offline Demo: Pre-record video in case of internet issues
+Simplified Features: If time runs out, focus on core 5 features only
+Key Milestones
+✅ Jan 26: Basic full-stack working
+✅ Jan 31: Core AI features complete
+✅ Feb 2: Demo-ready version
+✅ Feb 3: Presentation rehearsed
+Would you like me to create a Gantt chart or detailed task breakdown in a project management tool format (Trello/Notion style)?
+
+What is the data to collect
+
+Jan 24
+📊 Data Collection Requirements for Legal Agent Chatbot
+Based on your architecture, here's what data you need to collect:
+
+1. Legal Knowledge Base (RAG Database)
+Indian Legal Statutes & Acts
+Indian Penal Code (IPC) - all sections
+Code of Criminal Procedure (CrPC)
+Code of Civil Procedure (CPC)
+Indian Contract Act, 1872
+Information Technology Act, 2000 (for cyber crimes)
+Consumer Protection Act, 2019
+Motor Vehicles Act, 1988
+Family laws (Hindu Marriage Act, Special Marriage Act, etc.)
+Property laws (Transfer of Property Act, Registration Act)
+Labour laws (Industrial Disputes Act, Minimum Wages Act)
+Format: PDF/Text documents with section numbers and descriptions
+
+Sources:
+
+https://indiankanoon.org/
+https://legislative.gov.in/
+https://www.indiacode.nic.in/
+State-Specific Laws (Jurisdiction Data)
+State amendments to central laws
+State-specific acts (e.g., Tamil Nadu Shops Act, Maharashtra Stamp Act)
+Local municipal laws
+Key States to Cover: Tamil Nadu, Maharashtra, Karnataka, Delhi, Uttar Pradesh
+
+Format: Organized by state/jurisdiction in separate folders
+
+Case Laws & Precedents
+Supreme Court landmark judgments
+High Court judgments (state-wise)
+Case summaries with:
+Case number
+Parties involved
+Facts
+Legal issues
+Judgment summary
+Relevant sections
+Sources:
+
+Indian Kanoon API
+SCC Online (if accessible)
+Manupatra (if accessible)
+Minimum: 500-1000 relevant case summaries across domains
+
+Legal Templates & Documents
+Rental agreements
+Employment contracts
+Power of attorney
+Wills
+NOC formats
+Affidavit templates
+Divorce petitions
+Complaint formats
+Format: Docx/PDF templates with placeholders for customization
+
+2. Cyber Crime Data
+Cybercrime Complaint Categories
+Online financial fraud
+Hacking/Identity theft
+Social media crimes
+Cyber stalking/harassment
+Child pornography
+Online gambling
+Phishing/spoofing
+Jurisdiction Mapping
+Cyber cell contact details by state
+National Cyber Crime Reporting Portal procedures
+Police station jurisdictions for cyber crimes
+Sources:
+
+https://cybercrime.gov.in/
+State cyber cell websites
+3. Lawyer Database
+Lawyer Profiles
+For each lawyer, collect:
+
+Name
+Practice areas (criminal, civil, family, corporate, cyber, etc.)
+Years of experience
+Location/jurisdiction
+Languages spoken
+Contact info
+Average consultation fees
+Success rate (if available)
+Sources:
+
+Bar Council directories
+Legal services websites
+Manual data entry (start with 50-100 lawyers)
+4. Legal Cost Data
+Fee Structures
+Court filing fees by case type and jurisdiction
+Average lawyer consultation fees by experience level
+Document registration charges
+Notary fees
+Expert witness fees
+Sources:
+
+Court fee calculators
+Bar association fee guidelines
+Government fee schedules
+5. Training Data for Models
+Intent Classification
+Create labeled dataset:
+
+Query: "My landlord is not returning deposit"
+Label: civil_dispute, jurisdiction: state_specific
+Domain: property_law
+Minimum: 500-1000 labeled queries across:
+
+Criminal law
+Civil disputes
+Family law
+Cyber crimes
+Consumer complaints
+Property disputes
+Labour issues
+Confidence Score Training Data
+Collect query-answer pairs with quality ratings:
+
+Query: "What is Section 420 IPC?"
+Answer: "..."
+Confidence: HIGH (statute-based answer)
+
+Query: "Will I win my case?"
+Answer: "..."
+Confidence: LOW (case-specific, needs more context)
+Hallucination Detection Dataset
+Correct legal facts
+Common misconceptions
+Fabricated case laws
+Incorrect legal advice examples
+6. Multilingual Data
+Translation Corpus
+Legal terms in Hindi, Tamil, English
+Common legal phrases
+Court terminology
+Example:
+
+English: "First Information Report"
+Hindi: "प्रथम सूचना रिपोर्ट"
+Tamil: "முதல் தகவல் அறிக்கை"
+Minimum: 500 legal terms translated
+
+Regional Language Queries
+Common legal questions in Hindi
+Common legal questions in Tamil
+Colloquial ways people ask legal questions
+7. Document Analysis Training Data
+Sample Contracts
+50-100 real/anonymized contracts
+Labeled with:
+Contract type
+Key clauses
+Potential red flags
+Jurisdiction
+Handwritten Document Samples
+Various handwriting styles
+Different document types (agreements, wills, affidavits)
+For OCR training/testing
+8. Validation & Safety Data
+Out-of-Scope Queries
+Examples of what the chatbot should reject:
+
+Medical advice disguised as legal
+Requests for illegal activities
+Personal attacks
+Spam
+Unsafe Query Patterns
+Queries seeking help with crimes
+Attempts to misuse the system
+Privacy violation attempts
+Data Collection Priority (For Hackathon)
+🔴 Critical (Must Have by Jan 31)
+100 Indian statutes (IPC, CrPC, IT Act, Contract Act)
+50 legal document templates
+200 case summaries (mix of Supreme Court + High Court)
+500 intent-labeled queries
+Legal terms in 3 languages (200 terms minimum)
+20 lawyer profiles (for demo)
+Basic jurisdiction mapping (5 states)
+🟡 Important (Nice to Have by Feb 2)
+State-specific laws (3-5 states)
+Cybercrime reporting procedures
+Cost estimation data
+50 handwritten document samples
+🟢 Optional (Post-Hackathon)
+Comprehensive case law database
+Extensive lawyer directory
+Historical legal precedents
+Advanced hallucination detection corpus
+Data Format & Organization
+/data
+  /legal_statutes
+    /central_acts
+      - ipc.json
+      - crpc.json
+      - it_act.json
+    /state_acts
+      /tamil_nadu
+      /maharashtra
+  /case_laws
+    - supreme_court.json
+    - high_court_tn.json
+  /templates
+    - rental_agreement.docx
+    - employment_contract.docx
+  /translations
+    - legal_terms.csv
+  /training_data
+    - intent_classification.json
+    - confidence_scores.json
+  /lawyers
+    - lawyer_directory.json
+  /cyber_data
+    - complaint_categories.json
+    - jurisdiction_mapping.json
+Data Sources (Free & Quick)
+Immediate (Available Now):
+Indian Kanoon - Free legal database
+IndiaCode.nic.in - Government legal repository
+Cybercrime.gov.in - Cybercrime data
+Bar Council websites - Lawyer info
+APIs to Use:
+Indian Kanoon API (if available)
+Government open data portals
+Manual Collection:
+Legal templates from LawRato, Vakilsearch (for reference)
+Create your own simplified versions
+Quick Start Data Collection Plan
+Today (Jan 24):
+
+Download 20 key acts from IndiaCode
+Collect 10 legal templates
+Create 100 sample queries for intent classification
+Jan 25-26:
+
+Scrape 100 case summaries from Indian Kanoon
+Build translation dictionary (100 terms)
+Collect cyber complaint procedures
+Jan 27-28:
+
+Manually create 20 lawyer profiles
+Build jurisdiction mapping
+Organize all data in proper format
+Would you like me to:
+
+Create web scraping scripts for Indian Kanoon/IndiaCode?
+Provide sample data structures (JSON schemas)?
+Help prioritize which 100 statutes to collect first?
+Will N8N be able to handle multilingual data by itself
+
+Jan 24
+🤔 N8N and Multilingual Data Handling
+Short Answer: NO, N8N cannot handle multilingual data by itself
+N8N is a workflow automation tool, not a language processing framework. Here's what it can and cannot do:
+
+What N8N CAN Do:
+✅ 1. Pass Multilingual Text Between Services
+Route Hindi/Tamil/English text through workflows
+Send data to external translation APIs
+Store multilingual data in databases
+✅ 2. Integration with Translation Services
+N8N Workflow Example:
+User Input (Tamil) 
+  → Google Translate API 
+  → English Text 
+  → LLM Processing 
+  → Google Translate API 
+  → Tamil Response
+✅ 3. Basic Text Operations
+String concatenation
+Regex matching (if you define patterns)
+JSON parsing with multilingual fields
+What N8N CANNOT Do:
+❌ 1. Language Detection
+Cannot automatically identify if text is Hindi/Tamil/English
+Needs external service (Google Cloud Translation API, Azure Cognitive Services)
+❌ 2. Translation
+No built-in translation capabilities
+Must call external APIs (Google Translate, DeepL, Azure Translator)
+❌ 3. Text Understanding
+Cannot understand meaning in Hindi/Tamil
+Cannot do sentiment analysis
+Cannot extract entities from regional languages
+❌ 4. Multilingual NLP
+No tokenization for Indian languages
+No named entity recognition (NER)
+No intent classification
+Your Architecture Reality Check
+Looking at your workflow diagram, here's what you need:
+
+INPUT PROCESSING LAYER
+User Input (Hindi/Tamil/English)
+  ↓
+Language Detection ❌ (N8N can't do this)
+  ↓
+Translation to English ❌ (N8N can't do this)
+  ↓
+Text Normalization ❌ (N8N can't do this)
+Solution: You need Python services/APIs that N8N can call
+
+Correct Approach for Multilingual Handling
+Option 1: Python Backend + N8N for Orchestration
+N8N Workflow:
+1. Receive user input
+2. HTTP Request → Python Flask API (language detection)
+3. HTTP Request → Python Flask API (translation if needed)
+4. HTTP Request → LLM API (with English query)
+5. HTTP Request → Python Flask API (translate response back)
+6. Return to user
+What does what:
+
+N8N: Routes data between services
+Python Flask: Language detection, translation, NLP
+LLM: Legal reasoning in English
+Option 2: All-in-Python (No N8N for ML Tasks)
+python
+# Your Flask backend handles everything:
+
+@app.route('/chat', methods=['POST'])
+def chat():
+    user_input = request.json['message']
+    
+    # Language detection (using langdetect/polyglot)
+    detected_lang = detect_language(user_input)
+    
+    # Translation if needed (using googletrans/deep-translator)
+    if detected_lang != 'en':
+        english_query = translate_to_english(user_input, detected_lang)
+    
+    # LLM processing
+    llm_response = get_legal_answer(english_query)
+    
+    # Translate back
+    if detected_lang != 'en':
+        final_response = translate_from_english(llm_response, detected_lang)
+    
+    return jsonify({'response': final_response})
+```
+
+**N8N's role:** Only for MCP integrations (Gmail, Slack notifications)
+
+---
+
+## **What N8N IS Good For in Your Project:**
+
+### ✅ **MCP Integration & Case Update Notifications**
+```
+N8N Workflow for Case Updates:
+1. Trigger: Webhook from court website/manual update
+2. Store update in MongoDB
+3. HTTP Request → Send email via Gmail API
+4. HTTP Request → Send Slack message
+5. HTTP Request → Send in-app notification
+```
+
+### ✅ **Document Generation Workflow**
+```
+N8N Workflow:
+1. Trigger: User requests rental agreement
+2. HTTP Request → Python API (fill template with user data)
+3. HTTP Request → PDF generation service
+4. Store PDF in cloud storage
+5. Send download link to user
+```
+
+### ✅ **Cyber Complaint Automation**
+```
+N8N Workflow:
+1. User fills complaint form
+2. HTTP Request → Validate data (Python API)
+3. HTTP Request → Submit to cybercrime portal API
+4. Generate acknowledgment PDF
+5. Email confirmation to user
+Tools You ACTUALLY Need for Multilingual Support
+1. Language Detection
+Python Libraries:
+
+langdetect (fast, lightweight)
+polyglot (better for Indian languages)
+fasttext (Facebook's model, very accurate)
+python
+from langdetect import detect
+
+text = "यह एक कानूनी सवाल है"
+lang = detect(text)  # Returns: 'hi'
+2. Translation
+Options:
+
+Google Cloud Translation API (paid, best quality)
+DeepL API (paid, very accurate)
+LibreTranslate (free, self-hosted)
+IndicTrans (open-source, optimized for Indian languages)
+python
+from googletrans import Translator
+
+translator = Translator()
+result = translator.translate("வணக்கம்", src='ta', dest='en')
+print(result.text)  # "Hello"
+```
+
+---
+
+### **3. Multilingual LLMs**
+**Models that understand Hindi/Tamil natively:**
+- **GPT-4** (supports 50+ languages)
+- **Gemini Pro** (good with Indian languages)
+- **AI4Bharat IndicBERT** (specialized for Indian languages)
+- **mBART** (Facebook's multilingual model)
+
+---
+
+## **Recommended Architecture for Hackathon**
+
+### **Minimal Setup (2 Days Left Before Feb 3):**
+```
+Frontend (React)
+  ↓
+Backend (Flask)
+  ├─ Language Detection (langdetect library)
+  ├─ Translation (googletrans library - free tier)
+  ├─ LLM Integration (OpenAI API - supports multilingual)
+  └─ Response formatting
+  ↓
+N8N (Optional)
+  └─ Only for MCP notifications (email/Slack)
+```
+
+**Why this works:**
+- Python handles ALL language processing
+- N8N only for non-ML tasks (notifications)
+- LLM (GPT-4/Gemini) handles multilingual understanding
+
+---
+
+### **Better Setup (Post-Hackathon):**
+```
+Frontend
+  ↓
+API Gateway (Flask)
+  ↓
+Microservices:
+  ├─ Language Service (FastAPI)
+  │   └─ Detection + Translation
+  ├─ Legal RAG Service (LangChain)
+  │   └─ Vector search + LLM
+  ├─ Document Service (FastAPI)
+  │   └─ OCR + Analysis
+  └─ Notification Service (N8N)
+      └─ Email/Slack/SMS
+For Your Hackathon Demo:
+Simple Multilingual Flow:
+python
+# In your Flask backend:
+
+from langdetect import detect
+from googletrans import Translator
+from openai import OpenAI
+
+translator = Translator()
+client = OpenAI(api_key="your-key")
+
+def process_query(user_input):
+    # 1. Detect language
+    lang = detect(user_input)
+    
+    # 2. Translate to English if needed
+    if lang != 'en':
+        english_query = translator.translate(user_input, dest='en').text
+    else:
+        english_query = user_input
+    
+    # 3. Get LLM response (in English)
+    response = client.chat.completions.create(
+        model="gpt-4",
+        messages=[
+            {"role": "system", "content": "You are a legal expert..."},
+            {"role": "user", "content": english_query}
+        ]
+    )
+    
+    answer = response.choices[0].message.content
+    
+    # 4. Translate back if needed
+    if lang != 'en':
+        final_answer = translator.translate(answer, dest=lang).text
+    else:
+        final_answer = answer
+    
+    return {
+        'detected_language': lang,
+        'answer': final_answer
+    }
+Final Recommendation:
+❌ Don't use N8N for:
+Language detection
+Translation
+NLP tasks
+Text processing
+✅ Use N8N for:
+MCP email/Slack notifications
+Webhook-based automations
+Non-ML workflow orchestration
+✅ Use Python for:
+ALL multilingual processing
+LLM integration
+RAG pipeline
+Document analysis
+Quick Decision for Your Team:
+Question: Do we need N8N at all for the hackathon?
+
+Answer:
+
+For demo purposes: NO, focus on core Python backend
+For MCP feature: YES, but implement it LAST (Feb 2) if time permits
+Priority: Get multilingual chat working in Python first
+Would you like me to:
+
+Write a Python script for multilingual handling?
+Create a simple N8N workflow for just MCP notifications?
+Suggest alternative tools to N8N for your use case?
+Focusing just on 1,2,3,4,6 in the data collection, we want to also collect data in multilingual reather than building a translation dictionary.
+Give me the details on what to collect and the sources
+
+Jan 24
+📊 Multilingual Legal Data Collection Strategy
+Collecting native multilingual legal data instead of translating - smart move! Here's what to collect:
+
+1. Legal Statutes & Acts (Multilingual)
+What to Collect:
+Central Acts in 3 Languages:
+Indian Penal Code (IPC) - भारतीय दंड संहिता - இந்திய தண்டனைச் சட்டம்
+Code of Criminal Procedure (CrPC) - दंड प्रक्रिया संहिता - குற்றவியல் நடைமுறைச் சட்டம்
+Indian Contract Act, 1872
+Information Technology Act, 2000
+Consumer Protection Act, 2019
+Motor Vehicles Act, 1988
+Hindu Marriage Act, 1955
+Transfer of Property Act, 1882
+Negotiable Instruments Act, 1881
+Indian Evidence Act, 1872
+Format per statute:
+
+json
+{
+  "act_name": {
+    "en": "Indian Penal Code",
+    "hi": "भारतीय दंड संहिता",
+    "ta": "இந்திய தண்டனைச் சட்டம்"
+  },
+  "sections": [
+    {
+      "section_number": "420",
+      "title": {
+        "en": "Cheating and dishonestly inducing delivery of property",
+        "hi": "धोखाधड़ी और बेईमानी से संपत्ति की डिलीवरी",
+        "ta": "மோசடி மற்றும் நேர்மையற்ற முறையில் சொத்து ஒப்படைப்பு"
+      },
+      "description": {
+        "en": "Whoever cheats and thereby dishonestly induces...",
+        "hi": "जो कोई धोखा देता है और इस तरह बेईमानी से...",
+        "ta": "யார் ஏமாற்றுகிறார் மற்றும் அதன் மூலம் நேர்மையற்ற முறையில்..."
+      },
+      "punishment": {
+        "en": "imprisonment up to 7 years and fine",
+        "hi": "7 साल तक की कैद और जुर्माना",
+        "ta": "7 ஆண்டுகள் வரை சிறை மற்றும் அபராதம்"
+      }
+    }
+  ]
+}
+Sources for Multilingual Statutes:
+🔴 Primary Sources (Official Translations):
+India Code (Government Official)
+URL: https://www.indiacode.nic.in/
+Languages: English, Hindi (official translations)
+What's available: All central acts
+How to access:
+Browse by ministry
+Download PDFs
+Some acts have Hindi versions officially published
+Legislative Department Website
+URL: https://legislative.gov.in/
+Languages: English, Hindi
+What's available: Constitution, central acts
+Ministry of Law and Justice
+URL: https://lawmin.gov.in/
+Languages: English, Hindi
+Official Hindi translations of major acts
+🟡 Secondary Sources (Community/Legal Websites):
+Indian Kanoon
+URL: https://indiankanoon.org/
+Languages: English (primary), some Hindi content
+What's available:
+Statutes with explanations
+Can scrape section-wise
+Scraping: Allowed with attribution
+Vakil Search Blog/Resources
+URL: https://vakilsearch.com/blog/
+Languages: English, some Hindi articles
+What's available: Simplified legal explanations
+LawRato
+URL: https://lawrato.com/
+Languages: English, Hindi legal guides
+What's available: Legal Q&A, guides
+MyAdvo
+URL: https://myadvo.in/
+Languages: English, Hindi
+What's available: Legal articles, act summaries
+🟢 Tamil Sources:
+Tamil Nadu Government Legal Portal
+URL: http://www.tn.gov.in/
+Languages: Tamil, English
+What's available: State acts, government orders
+Tamil Legal Blogs/Websites:
+Search: "இந்திய சட்டங்கள்" (Indian Laws in Tamil)
+Legal awareness websites in Tamil
+Example: தமிழ் சட்ட வழிகாட்டி blogs
+Universal Legal Tamil Resources
+Tamil Wikipedia Legal Articles
+URL: https://ta.wikipedia.org/
+Search for: "இந்திய தண்டனைச் சட்டம்" (IPC), etc.
+Realistic Collection Strategy:
+For Hackathon (By Jan 31):
+
+20 major acts in English (full text)
+Top 10 acts in Hindi (focus on IPC, CrPC, IT Act, Contract Act)
+Top 5 acts in Tamil (IPC, basic laws)
+Total: ~100 sections in all 3 languages
+Sources Priority:
+
+IndiaCode.nic.in (English + Hindi official)
+Indian Kanoon (English, detailed)
+Tamil government portals (Tamil)
+Manual translation of critical 50 sections using Google Translate (mark as "machine translated")
+2. Case Laws & Precedents (Multilingual)
+What to Collect:
+Case Summary Format:
+json
+{
+  "case_number": "AIR 1978 SC 597",
+  "case_name": {
+    "en": "Maneka Gandhi vs Union of India",
+    "hi": "मेनका गांधी बनाम भारत संघ",
+    "ta": "மேனகா காந்தி எதிராக இந்திய ஒன்றியம்"
+  },
+  "court": "Supreme Court of India",
+  "year": 1978,
+  "summary": {
+    "en": "Landmark case on personal liberty and natural justice...",
+    "hi": "व्यक्तिगत स्वतंत्रता और प्राकृतिक न्याय पर ऐतिहासिक मामला...",
+    "ta": "தனிப்பட்ட சுதந்திரம் மற்றும் இயற்கை நீதி குறித்த மைல்கல் வழக்கு..."
+  },
+  "legal_principle": {
+    "en": "Article 21 includes right to livelihood",
+    "hi": "अनुच्छेद 21 में आजीविका का अधिकार शामिल है",
+    "ta": "பிரிவு 21 வாழ்வாதார உரிமையை உள்ளடக்கியது"
+  },
+  "relevant_sections": ["Article 21", "Article 14"],
+  "jurisdiction": "pan-india"
+}
+Sources for Multilingual Case Laws:
+🔴 Primary Sources:
+Indian Kanoon
+URL: https://indiankanoon.org/
+API: Available (https://api.indiankanoon.org/doc/)
+Languages: English (full), some Hindi summaries
+What to collect:
+100 landmark Supreme Court cases
+50 High Court cases per state (TN, Maharashtra, Delhi)
+How to scrape:
+python
+import requests
+
+def get_case_details(doc_id):
+    url = f"https://api.indiankanoon.org/doc/{doc_id}/"
+    response = requests.get(url)
+    return response.json()
+Supreme Court of India Website
+URL: https://main.sci.gov.in/judgments
+Languages: English
+What's available: Recent judgments (PDF
+JUst give me the sources
+
+Jan 24
+📚 Multilingual Legal Data Sources
+1. Legal Statutes & Acts
+Official Government Sources:
+India Code (Official)
+URL: https://www.indiacode.nic.in/
+Languages: English, Hindi
+Legislative Department
+URL: https://legislative.gov.in/
+Languages: English, Hindi
+Ministry of Law and Justice
+URL: https://lawmin.gov.in/
+Languages: English, Hindi
+Hindi Legal Content:
+Drishti IAS (Hindi Legal Section)
+URL: https://www.drishtiias.com/hindi
+Language: Hindi
+Jagran Josh (Legal Section)
+URL: https://www.jagranjosh.com/general-knowledge/list-of-important-acts-in-india-1545211838-1
+Language: Hindi
+Wikipedia Hindi (Legal Articles)
+URL: https://hi.wikipedia.org/
+Search: "भारतीय कानून", "आईपीसी"
+Pratiyogita Darpan (Legal Section)
+URL: Various Hindi legal magazines
+Language: Hindi
+Tamil Legal Content:
+Tamil Nadu Government Portal
+URL: https://www.tn.gov.in/
+Languages: Tamil, English
+Tamil Nadu Legislative Assembly
+URL: https://www.assembly.tn.gov.in/
+Languages: Tamil, English
+Wikipedia Tamil (Legal Articles)
+URL: https://ta.wikipedia.org/
+Search: "இந்திய சட்டங்கள்", "இந்திய தண்டனைச் சட்டம்"
+Dinamalar Legal Section
+URL: https://www.dinamalar.com/
+Language: Tamil (news site with legal content)
+Dinakaran Legal News
+URL: https://www.dinakaran.com/
+Language: Tamil
+2. Case Laws & Precedents
+English Sources:
+Indian Kanoon
+URL: https://indiankanoon.org/
+API: https://api.indiankanoon.org/
+Language: English
+Supreme Court of India
+URL: https://main.sci.gov.in/judgments
+Language: English
+High Courts (State-wise):
+Madras HC: https://www.hcmadras.tn.nic.in/
+Bombay HC: https://bombayhighcourt.nic.in/
+Delhi HC: https://delhihighcourt.nic.in/
+Language: English
+Hindi Legal Databases:
+Legal Service India (Hindi Section)
+URL: http://www.legalserviceindia.com/
+Has some Hindi content
+Hindi Legal Blogs:
+Search: "कानूनी फैसले हिंदी में"
+Various legal awareness blogs
+Tamil Case Summaries:
+Tamil Nadu State Legal Services Authority
+URL: http://www.tnslsa.tn.gov.in/
+Languages: Tamil, English
+Tamil Legal Blogs/News Sites:
+Search: "சட்ட தீர்ப்புகள்" (Legal judgments)
+Dinamalar, Dinakaran legal sections
+3. Legal Templates & Documents
+English Templates:
+Vakilsearch
+URL: https://vakilsearch.com/
+Language: English
+Free templates available
+LawRato
+URL: https://lawrato.com/legal-documents
+Language: English
+MyAdvo
+URL: https://myadvo.in/
+Language: English
+LegalDesk
+URL: https://www.legaldesk.com/
+Language: English
+IndiaFilings
+URL: https://www.indiafilings.com/
+Language: English
+Hindi Legal Documents:
+Hindi Legal Template Sites:
+Search: "कानूनी दस्तावेज़ टेम्पलेट"
+Various sites offering Hindi templates
+Government Forms (Hindi):
+District court websites often have Hindi forms
+Search: "[State] जिला न्यायालय"
+Tamil Legal Documents:
+Tamil Nadu District Courts
+Various district court websites
+Search: "தமிழ்நாடு மாவட்ட நீதிமன்றம்"
+Forms in Tamil available
+Tamil Legal Document Providers:
+Search: "சட்ட ஆவணங்கள் வார்ப்புருக்கள்"
+4. Cyber Crime Data
+Official Portals:
+National Cyber Crime Reporting Portal
+URL: https://cybercrime.gov.in/
+Languages: English, Hindi
+CERT-In (Indian Computer Emergency Response Team)
+URL: https://www.cert-in.org.in/
+Languages: English, Hindi
+Ministry of Home Affairs (Cyber Division)
+URL: https://www.mha.gov.in/
+Languages: English, Hindi
+State Cyber Cells:
+Tamil Nadu Cyber Crime
+URL: https://tncybercrime.tn.gov.in/
+Languages: Tamil, English
+Maharashtra Cyber
+URL: https://cybercrime.mahapoliceonline.gov.in/
+Languages: English, Marathi, Hindi
+Karnataka Cyber Crime
+URL: https://ksp.karnataka.gov.in/
+Languages: English, Kannada
+Cyber Crime Educational Content:
+Cyber Dost (Multilingual)
+Twitter: @Cyberdost
+Languages: English, Hindi
+Awareness content
+Hindi Cyber Crime Guides:
+Search: "साइबर अपराध शिकायत हिंदी"
+Various awareness websites
+Tamil Cyber Awareness:
+Search: "இணைய குற்றங்கள் புகார்"
+Tamil Nadu police awareness campaigns
+6. Lawyer Database
+English Directories:
+Bar Council of India
+URL: https://www.barcouncilofindia.org/
+Language: English
+State Bar Council Websites:
+Tamil Nadu Bar Council: http://www.tnbcollege.org/
+Maharashtra Bar Council: http://www.barcouncilofindia.org/
+Languages: English, regional
+Lawyer Listing Platforms:
+Vakil Search: https://vakilsearch.com/
+LawRato: https://lawrato.com/lawyers
+MyAdvo: https://myadvo.in/
+Legal251: https://legal251.com/
+Language: Primarily English
+Regional Lawyer Directories:
+Hindi Legal Services Directories:
+Search: "वकील खोजें" + city name
+Various regional directories
+Tamil Lawyer Directories:
+Search: "வழக்கறிஞர்கள்" + city name
+Local bar association websites
+Additional Multilingual Resources
+Legal Awareness Content:
+Nyaya (Legal Awareness App)
+Multilingual legal information
+Check if data accessible
+Tele-Law Platform
+URL: https://www.doj.gov.in/tele-law/
+Languages: Multiple Indian languages
+Legal Services Authorities (State-wise):
+National: http://nalsa.gov.in/
+Tamil Nadu: http://www.tnslsa.tn.gov.in/
+Languages: English, regional
+YouTube Channels (Multilingual Legal Content):
+Hindi Legal Channels:
+"Legal Gyan Hindi"
+"Indian Kanoon Hindi"
+"Vakeel Sahab"
+Tamil Legal Channels:
+"Tamil Legal Awareness"
+Various advocate channels
+Translation Support (If Needed):
+Bhashini (Government AI Translation)
+URL: https://bhashini.gov.in/
+For Indian languages translation
+AI4Bharat IndicTrans
+URL: https://github.com/AI4Bharat/indictrans
+Open-source translation for Indian languages
+Quick Collection Priority (For Hackathon)
+Day 1-2 (Jan 24-25):
+India Code (20 acts in English + Hindi)
+Indian Kanoon (50 case summaries)
+Cybercrime.gov.in (complaint procedures)
+Day 3-4 (Jan 26-27):
+Tamil Nadu govt portal (Tamil acts)
+Vakilsearch/LawRato (20 templates)
+Bar Council sites (50 lawyer profiles)
+Day 5-6 (Jan 28-29):
+Compile and structure all data
+Create JSON/database format
+Test with your RAG pipeline
+Pro Tip: For Tamil content, many official documents are bilingual (Tamil + English side-by-side), making collection easier!
+
+Tell me what data to be taken form 1. In short
+
+Jan 24
+📋 Data to Collect from Legal Statutes & Acts
+What to Extract from Each Act/Statute:
+1. Basic Metadata
+Act name (EN/HI/TA)
+Year of enactment
+Ministry/Department
+Latest amendment date
+2. Section-wise Data
+Section number
+Section title/heading (EN/HI/TA)
+Full text description (EN/HI/TA)
+Punishment/penalty (if applicable)
+Fine amount/imprisonment duration
+3. Key Legal Terms
+Definitions section
+Important legal terminology
+Technical terms specific to that act
+4. Jurisdiction Info
+Applicable states (all-India vs state-specific)
+Exceptions by region
+5. Related Acts
+Cross-references to other laws
+Amendments affecting this act
+Priority Acts to Collect (Top 20):
+Criminal Law:
+Indian Penal Code (IPC) - All sections
+Code of Criminal Procedure (CrPC)
+Indian Evidence Act
+Cyber Law:
+Information Technology Act, 2000 (full)
+Civil/Contract:
+Indian Contract Act, 1872
+Negotiable Instruments Act
+Transfer of Property Act
+Consumer:
+Consumer Protection Act, 2019
+Family:
+Hindu Marriage Act
+Special Marriage Act
+Domestic Violence Act
+Property:
+Registration Act
+Limitation Act
+Motor/Insurance:
+Motor Vehicles Act
+Labour:
+Minimum Wages Act
+Payment of Wages Act
+Business:
+Companies Act (key sections)
+Partnership Act
+Others:
+Right to Information Act
+Protection of Children from Sexual Offences (POCSO)
+Minimum Data Target for Hackathon:
+20 acts in English (full)
+10 acts in Hindi (key sections: ~50 sections total)
+5 acts in Tamil (key sections: ~25 sections total)
+Focus on: IPC, CrPC, IT Act, Contract Act, Consumer Protection Act
+JSON Structure Example:
+json
+{
+  "act_id": "IPC",
+  "act_name": {
+    "en": "Indian Penal Code",
+    "hi": "भारतीय दंड संहिता",
+    "ta": "இந்திய தண்டனைச் சட்டம்"
+  },
+  "year": 1860,
+  "sections": [
+    {
+      "section": "420",
+      "title": {
+        "en": "Cheating",
+        "hi": "धोखाधड़ी",
+        "ta": "மோசடி"
+      },
+      "description": {
+        "en": "Whoever cheats...",
+        "hi": "जो कोई धोखा देता है...",
+        "ta": "யார் ஏமாற்றுகிறார்..."
+      },
+      "punishment": {
+        "en": "7 years + fine",
+        "hi": "7 साल + जुर्माना",
+        "ta": "7 ஆண்டுகள் + அபராதம்"
+      }
+    }
+  ]
+}
+**Focus: Section number, title, description, punishment in
+
+In short
+
+Jan 24
+📋 Data to Collect from Legal Statutes & Acts (Short)
+What to Extract:
+Act name (EN/HI/TA)
+Section number
+Section title (EN/HI/TA)
+Section description (EN/HI/TA)
+Punishment/Penalty (if applicable)
+Jurisdiction (all-India or state-specific)
+Top 20 Acts to Collect:
+Must-Have (10):
+Indian Penal Code (IPC)
+Code of Criminal Procedure (CrPC)
+Information Technology Act, 2000
+Indian Contract Act, 1872
+Consumer Protection Act, 2019
+Hindu Marriage Act
+Motor Vehicles Act
+Negotiable Instruments Act
+Indian Evidence Act
+Domestic Violence Act
+Good-to-Have (10):
+Transfer of Property Act
+Registration Act
+Special Marriage Act
+Right to Information Act
+POCSO Act
+Minimum Wages Act
+Companies Act (key sections)
+Partnership Act
+Limitation Act
+Payment of Wages Act
+Hackathon Target:
+English: 20 acts (full sections)
+Hindi: 10 acts (key 50 sections)
+Tamil: 5 acts (key 25 sections)
+Focus: IPC, CrPC, IT Act, Contract Act, Consumer Protection Act
+
+Is there an api key or anything in indian kannoon or anything else?
+
+Jan 24
+🔑 API Keys & Access for Legal Data Sources
+Indian Kanoon
+API Status:
+❌ NO official public API with keys
+✅ Web scraping is ALLOWED (mentioned in their terms)
+✅ Free to use with proper attribution
+How to Access:
+python
+# Direct URL scraping (no API key needed)
+import requests
+from bs4 import BeautifulSoup
+
+url = "https://indiankanoon.org/doc/1569253/"  # Example case
+response = requests.get(url)
+soup = BeautifulSoup(response.text, 'html.parser')
+Best Practice:
+Add delays between requests (be respectful)
+Provide attribution in your app
+Use: User-Agent header in requests
+Other Sources - API/Access Status
+✅ FREE - No API Key Needed:
+India Code (indiacode.nic.in)
+No API
+Download PDFs directly
+Scrape allowed (government site)
+Legislative.gov.in
+No API
+Public access
+Download PDFs
+Cybercrime.gov.in
+No public API
+Can scrape procedures/guidelines
+Public information
+Supreme Court Website
+No API
+PDFs available for download
+Public judgments
+High Court Websites
+No APIs
+Public access to judgments
+🔑 PAID/LIMITED - API Keys Required:
+SCC Online
+❌ Paid subscription needed
+Professional legal database
+Not suitable for hackathon
+Manupatra
+❌ Paid subscription
+Professional legal database
+Not suitable for hackathon
+LexisNexis India
+❌ Expensive enterprise solution
+Not for student projects
+🟡 CONDITIONAL ACCESS:
+Bar Council of India
+No API
+Public lawyer registry
+Can scrape with care
+Legal Service Platforms (Vakilsearch, LawRato, MyAdvo)
+No public APIs
+Can scrape public pages (check terms)
+Respect rate limits
+Translation APIs (If Needed)
+Free Tier Available:
+Google Translate API
+✅ Free tier: $10 credit/month
+API key required (free from Google Cloud)
+500K characters/month free
+URL: https://cloud.google.com/translate
+Bhashini (Government)
+✅ FREE for Indian languages
+API available
+Register at: https://bhashini.gov.in/ulca/model/explore-models
+Better for Hindi/Tamil
+LibreTranslate
+✅ Completely FREE
+Self-hosted or public instance
+No API key needed for public instance
+URL: https://libretranslate.com/
+DeepL API
+🟡 Free tier: 500K characters/month
+API key required
+Better quality than Google
+Limited Indian language support
+AI/LLM APIs (For Legal Reasoning)
+OpenAI (GPT-4)
+🔑 API key required
+$5 free credit for new accounts
+Pay-as-you-go after that
+URL: https://platform.openai.com/
+Google Gemini
+✅ FREE tier available (Gemini Pro)
+API key required (free)
+Good multilingual support
+URL: https://ai.google.dev/
+Anthropic Claude
+🔑 API key required
+Limited free tier
+URL: https://console.anthropic.com/
+Hugging Face (Open Models)
+✅ FREE
+API token (free)
+Can use models like Mistral, Llama
+URL: https://huggingface.co/
+Recommended Setup for Hackathon (No Cost)
+Data Collection:
+python
+# No API keys needed!
+import requests
+from bs4 import BeautifulSoup
+import time
+
+# Indian Kanoon scraping
+def scrape_case(case_url):
+    headers = {'User-Agent': 'Mozilla/5.0 (Educational Project)'}
+    response = requests.get(case_url, headers=headers)
+    time.sleep(2)  # Be respectful
+    return response.text
+
+# India Code PDF download
+def download_act(act_url):
+    response = requests.get(act_url)
+    with open('act.pdf', 'wb')
+Can you please answer in short?
+
+Jan 24
+🔑 API Keys & Access - SHORT
+Indian Kanoon:
+❌ No API key
+✅ Web scraping allowed (free, with attribution)
+Just use requests + BeautifulSoup
+Other Legal Sources:
+India Code: No API, scrape/download PDFs freely
+Cybercrime.gov.in: No API, public access
+Court websites: No API, public PDFs
+SCC Online/Manupatra: ❌ Paid, skip for hackathon
+Translation APIs:
+Google Translate: Free tier ($10/month credit)
+Bhashini (Govt): ✅ FREE for Indian languages
+LibreTranslate: ✅ Completely FREE, no key needed
+LLM APIs:
+Google Gemini: ✅ FREE tier (best for hackathon)
+OpenAI GPT-4: $5 free credit
+Hugging Face: ✅ FREE (open models)
+Best for Hackathon (Zero Cost):
+Scrape Indian Kanoon (no key)
+Use Gemini API (free tier)
+Use LibreTranslate or Bhashini (free)
+✅ No paid APIs needed for your project!
+
+Legal Statutes & Acts
+Case Laws & Precedents
+Legal Templates & Documents
+Cyber Crime Data
+Lawyer Database
+
+For each of these give me just the topics that have to be collected in bullet points. Make it short and crisp
+
+Jan 24
+📋 Data Collection Topics
+1. Legal Statutes & Acts
+Indian Penal Code (IPC)
+Code of Criminal Procedure (CrPC)
+Information Technology Act, 2000
+Indian Contract Act, 1872
+Consumer Protection Act, 2019
+Hindu Marriage Act
+Motor Vehicles Act
+Negotiable Instruments Act
+Indian Evidence Act
+Domestic Violence Act
+Transfer of Property Act
+Registration Act
+POCSO Act
+Right to Information Act
+Companies Act (key sections)
+2. Case Laws & Precedents
+Supreme Court landmark judgments (50-100 cases)
+High Court judgments (Tamil Nadu, Maharashtra, Delhi)
+Case summaries with facts and legal principles
+Domain-wise cases:
+Criminal law
+Civil disputes
+Family law
+Cyber crimes
+Consumer complaints
+Property disputes
+Contract disputes
+3. Legal Templates & Documents
+Rental agreements
+Employment contracts
+Power of attorney
+Wills
+Affidavits
+Divorce petitions
+Consumer complaint formats
+NOC templates
+Sale deeds
+Partnership deeds
+Loan agreements
+Legal notices
+4. Cyber Crime Data
+Complaint categories (financial fraud, hacking, identity theft, cyber stalking, phishing)
+National Cyber Crime Portal procedures
+State-wise cyber cell contact details
+Jurisdiction mapping for cyber crimes
+Complaint filing formats
+IT Act sections related to cyber crimes
+5. Lawyer Database
+Lawyer name
+Practice areas (criminal, civil, family, corporate, cyber)
+Years of experience
+Location/jurisdiction
+Languages spoken
+Contact information
+Average consultation fees
+Bar Council registration number
+Official Government Sources:
+1. India Code (Official)
+   * URL: https://www.indiacode.nic.in/
+   * Languages: English, Hindi
+2. Legislative Department
+   * URL: https://legislative.gov.in/
+   * Languages: English, Hindi
+3. Ministry of Law and Justice
+   * URL: https://lawmin.gov.in/
+   * Languages: English, Hindi
+Hindi Legal Content:
+1. Drishti IAS (Hindi Legal Section)
+   * URL: https://www.drishtiias.com/hindi
+   * Language: Hindi
+2. Jagran Josh (Legal Section)
+   * URL: https://www.jagranjosh.com/general-knowledge/list-of-important-acts-in-india-1545211838-1
+   * Language: Hindi
+3. Wikipedia Hindi (Legal Articles)
+   * URL: https://hi.wikipedia.org/
+   * Search: "भारतीय कानून", "आईपीसी"
+4. Pratiyogita Darpan (Legal Section)
+   * URL: Various Hindi legal magazines
+   * Language: Hindi
+Tamil Legal Content:
+1. Tamil Nadu Government Portal
+   * URL: https://www.tn.gov.in/
+   * Languages: Tamil, English
+2. Tamil Nadu Legislative Assembly
+   * URL: https://www.assembly.tn.gov.in/
+   * Languages: Tamil, English
+3. Wikipedia Tamil (Legal Articles)
+   * URL: https://ta.wikipedia.org/
+   * Search: "இந்திய சட்டங்கள்", "இந்திய தண்டனைச் சட்டம்"
+4. Dinamalar Legal Section
+   * URL: https://www.dinamalar.com/
+   * Language: Tamil (news site with legal content)
+5. Dinakaran Legal News
+   * URL: https://www.dinakaran.com/
+   * Language: Tamil
+
+Indian Penal Code (IPC)Code of Criminal Procedure (CrPC)Information Technology Act, 2000Indian Contract Act, 1872Consumer Protection Act, 2019Hindu Marriage ActMotor Vehicles ActNegotiable Instruments Act
+
+For each topic i have given, assign the right link to search for in english hinid and tamil from the ones i have given. Strictly do it from this
+
+Show more
+Jan 24
+🔗 Topic-to-Source Mapping
+Indian Penal Code (IPC)
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "आईपीसी" or "भारतीय दंड संहिता")
+https://www.drishtiias.com/hindi
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "இந்திய தண்டனைச் சட்டம்")
+Code of Criminal Procedure (CrPC)
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "दंड प्रक्रिया संहिता")
+https://www.drishtiias.com/hindi
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "குற்றவியல் நடைமுறைச் சட்டம்")
+Information Technology Act, 2000
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "सूचना प्रौद्योगिकी अधिनियम")
+https://www.drishtiias.com/hindi
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "தகவல் தொழில்நுட்பச் சட்டம்")
+Indian Contract Act, 1872
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "भारतीय अनुबंध अधिनियम")
+https://www.jagranjosh.com/general-knowledge/list-of-important-acts-in-india-1545211838-1
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "இந்திய ஒப்பந்தச் சட்டம்")
+Consumer Protection Act, 2019
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+https://lawmin.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "उपभोक्ता संरक्षण अधिनियम")
+https://www.drishtiias.com/hindi
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "நுகர்வோர் பாதுகாப்பு சட்டம்")
+https://www.dinamalar.com/ (Search for related news)
+Hindu Marriage Act
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "हिंदू विवाह अधिनियम")
+https://www.jagranjosh.com/general-knowledge/list-of-important-acts-in-india-1545211838-1
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "இந்து திருமணச் சட்டம்")
+Motor Vehicles Act
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "मोटर वाहन अधिनियम")
+https://www.drishtiias.com/hindi
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "மோட்டார் வாகனச் சட்டம்")
+https://www.tn.gov.in/ (Transport department)
+Negotiable Instruments Act
+English:
+
+https://www.indiacode.nic.in/
+https://legislative.gov.in/
+Hindi:
+
+https://www.indiacode.nic.in/ (Hindi version)
+https://hi.wikipedia.org/ (Search: "परक्राम्य लिखत अधिनियम")
+https://www.jagranjosh.com/general-knowledge/list-of-important-acts-in-india-1545211838-1
+Tamil:
+
+https://ta.wikipedia.org/ (Search: "பேரம்பேசக்கூடிய ஆவணங்கள் சட்டம்")
+Note: For all Tamil content, Wikipedia Tamil and TN Government Portal are your primary sources. Hindi content is best from India Code (official) and Wikipedia Hindi.
+
+Will you be able to extract info from each of them
+
+Jan 24
+🤖 Can I Extract Info? - SHORT ANSWER
+YES - I Can Extract:
+✅ Direct Text Extraction:
+Wikipedia (English, Hindi, Tamil) - Easy
+Drishti IAS - Possible
+Jagran Josh - Possible
+News sites (Dinamalar, Dinakaran) - Possible
+NO - I Cannot Extract:
+❌ Government Sites (Protected/Complex):
+India Code (indiacode.nic.in) - I cannot access/scrape
+Legislative.gov.in - I cannot access
+Ministry sites (lawmin.gov.in) - I cannot access
+TN Government Portal - I cannot access
+TN Legislative Assembly - I cannot access
+Reason: Government sites often have:
+
+Bot protection
+CAPTCHAs
+Complex navigation
+PDF-only content
+What YOU Need to Do:
+Manual Download Required:
+Visit India Code → Download PDFs manually
+Visit Legislative sites → Download acts
+Convert PDFs to text using:
+PyPDF2
+pdfplumber
+OCR tools
+I Can Help With:
+✅ Writing Python scripts to:
+
+Extract from Wikipedia
+Parse downloaded PDFs
+Scrape accessible sites (Drishti, Jagran Josh)
+Structure extracted data into JSON
+✅ Cannot do:
+
+Access government portals directly
+Bypass CAPTCHAs
+Download protected PDFs
+Solution:
+You download → I help process
+
+Want me to write scraping scripts for Wikipedia/accessible sites?
+
+Get the IPC in tamil from wikipedia
+
+Jan 24
+I'll search for the Indian Penal Code in Tamil on Wikipedia.
+
+Let me fetch the Tamil Wikipedia page for IPC and extract the information.
+
+I can see the Tamil Wikipedia page for IPC, but I need to fetch the full content to extract the detailed information about sections and descriptions.
+
+I've successfully extracted the IPC content in Tamil from Wikipedia. Here's what I found:
+
+இந்தியத் தண்டனைச் சட்டம் (Indian Penal Code)
+Key Information:
+பின்புலம் (Background):
+
+Enacted: 1860
+Came into force: January 1, 1862
+Drafted by: Thomas Babington Macaulay (1835)
+Applies to: All of India (except Jammu & Kashmir - has its own Ranbir Penal Code)
+முக்கிய அம்சங்கள் (Key Features): The IPC is divided into 23 chapters with 511 sections covering:
+
+General principles
+Punishments
+Various offenses
+Important Sections Mentioned:
+
+Section 299-304: Murder and culpable homicide
+Section 354: Assault on women with intent to outrage modesty
+Section 376: Rape
+Section 377: Unnatural offenses (noted as decriminalized by Supreme Court in 2018)
+Section 124A: Sedition
+Section 420: Cheating
+Recent Changes:
+
+Replaced by Bharatiya Nyaya Sanhita, 2023 (came into effect July 1, 2024)
+Limitations:
+The Wikipedia Tamil page provides:
+
+✅ General overview and history
+✅ Important section numbers mentioned
+❌ NOT complete section-by-section descriptions
+❌ NOT full punishment details for each section
+What You Get:
+This is a summary page, not a complete legal database. For full section-wise Tamil content, you'll need:
+
+Official government translations (if available)
+Tamil legal websites
+Manual translation of English IPC sections
+Would you like me to:
+
+Search for more detailed Tamil IPC content from other sources?
+Extract specific sections that ARE mentioned in detail?
+Help create a scraping script to collect what's available?
+Give me what is needed for this project
+
+Jan 24
+📊 What's Needed for Your Legal Chatbot Project
+REALISTIC DATA COLLECTION (By Feb 3)
+1. Legal Statutes (Core)
+English (Priority):
+
+✅ IPC - Top 50 sections (420, 302, 354, 376, 498A, etc.)
+✅ IT Act 2000 - All cyber crime sections
+✅ CrPC - Basic procedure sections
+✅ Consumer Protection Act - Key sections
+✅ Contract Act - Basic contract law
+Hindi (Limited):
+
+✅ IPC - Top 20 sections translated
+✅ IT Act - Cyber sections only
+✅ Basic legal terms dictionary (200 terms)
+Tamil (Minimal):
+
+✅ IPC - Top 10 sections
+✅ Basic legal terms (100 terms)
+✅ Court procedures summary
+Reality Check: Full multilingual legal corpus is IMPOSSIBLE in 10 days. Focus on:
+
+English as primary (complete)
+Hindi/Tamil for demo (limited but functional)
+2. Case Laws (Simplified)
+Minimum Viable:
+
+50 landmark Supreme Court cases (English summaries)
+20 cyber crime cases
+10 consumer complaint cases
+Format: Brief summary + legal principle + relevant sections
+Skip: Full judgments, detailed analysis
+
+3. Legal Templates
+Must-Have (10 templates in English):
+
+Rental agreement
+Employment contract
+Power of attorney
+Will/Testament
+Affidavit
+Legal notice
+Consumer complaint
+Divorce petition
+Sale deed
+NOC
+Skip: Multilingual templates for now
+
+4. Cyber Crime Data
+Essential:
+
+Complaint categories (10 types)
+Cybercrime.gov.in filing procedure
+IT Act sections for each crime type
+State cyber cell contacts (5 states)
+5. Lawyer Database
+Demo Data:
+
+20-30 lawyer profiles (can be dummy/sample)
+Fields: Name, practice area, location, fees, contact
+Focus on major cities (Chennai, Mumbai, Delhi, Bangalore)
+Reality: Real lawyer data is hard to get. Create realistic samples for demo.
+
+TECHNICAL REQUIREMENTS
+Development Setup:
+Frontend:
+
+React.js
+Tailwind CSS
+Multilingual UI components (i18n)
+Backend:
+
+Flask/FastAPI
+Python 3.9+
+Database:
+
+MongoDB (structured legal data)
+Pinecone (vector database for RAG)
+AI/ML:
+
+LLM: Google Gemini (free tier) or GPT-4
+OCR: Tesseract or Google Vision API
+Language detection: langdetect library
+Translation: LibreTranslate or Google Translate API
+Deployment:
+
+Docker containers
+AWS (or free Render/Railway for hackathon)
+CORE FEATURES TO BUILD
+Priority 1 (Must Have by Feb 2):
+✅ 1. Multilingual Chat Interface
+
+Input in Hindi/Tamil/English
+Detect language
+Translate if needed
+Display response in user's language
+✅ 2. Jurisdiction-Aware Q&A
+
+Ask: "What is Section 420?"
+Response: IPC 420 explanation + punishment
+Show confidence score
+✅ 3. Document Upload + OCR
+
+Upload scanned document
+Extract text
+Basic contract analysis
+✅ 4. PDF Generation
+
+Simple rental agreement generator
+User fills form → Generate PDF
+✅ 5. Confidence Scoring
+
+High: Statute-based answers
+Medium: Case law based
+Low: General guidance
+Priority 2 (Nice to Have):
+🟡 6. Cyber Complaint Helper
+
+Guide user through complaint process
+Generate complaint draft
+🟡 7. Lawyer Recommendations
+
+Basic matching (by practice area + location)
+🟡 8. Cost Estimation
+
+Simple calculator based on case type
+🟡 9. Case Update Notifications
+
+Email/Slack integration via N8N
+Skip for Hackathon:
+❌ MCP integrations (too complex)
+❌ Multi-agent architecture (overkill)
+❌ Complete multilingual corpus
+❌ Real-time court data integration
+
+REALISTIC TIMELINE
+**Jan 25-26 (Weekend
+Ok, for this chatbot, i Hvae to build a rag pipeline....give me a step by step guide as to how to do it
+
+7:09 PM
+🔧 RAG Pipeline - Step-by-Step Guide for Legal Chatbot
+OVERVIEW: What is RAG?
+Retrieval-Augmented Generation:
+
+User asks question →
+Find relevant legal documents from your database →
+Send documents + question to LLM →
+LLM generates answer based on retrieved context
+STEP 1: Prepare Your Legal Data
+A. Collect & Structure Data
+json
+// Example: IPC Section Data
+{
+  "section_id": "IPC_420",
+  "act": "Indian Penal Code",
+  "section_number": "420",
+  "title": {
+    "en": "Cheating and dishonestly inducing delivery of property",
+    "hi": "धोखाधड़ी और बेईमानी से संपत्ति की डिलीवरी",
+    "ta": "மோசடி மற்றும் நேர்மையற்ற முறையில் சொத்து ஒப்படைப்பு"
+  },
+  "description": {
+    "en": "Whoever cheats and thereby dishonestly induces the person deceived...",
+    "hi": "जो कोई धोखा देता है और इस तरह बेईमानी से धोखा दिए गए व्यक्ति को...",
+    "ta": "யார் ஏமாற்றுகிறார் மற்றும் அதன் மூலம் ஏமாற்றப்பட்ட நபரை..."
+  },
+  "punishment": "Imprisonment up to 7 years and fine",
+  "jurisdiction": "all-india",
+  "category": "fraud"
+}
+B. Create Text Chunks
+Combine fields into searchable text:
+
+python
+def create_searchable_text(section):
+    text = f"""
+    Act: {section['act']}
+    Section: {section['section_number']}
+    Title: {section['title']['en']}
+    Description: {section['description']['en']}
+    Punishment: {section['punishment']}
+    Category: {section['category']}
+    """
+    return text.strip()
+STEP 2: Set Up Vector Database
+A. Install Dependencies
+bash
+pip install sentence-transformers
+pip install pinecone-client
+pip install langchain
+pip install openai  # or google-generativeai
+B. Choose Embedding Model
+python
+from sentence_transformers import SentenceTransformer
+
+# Load embedding model (free, runs locally)
+model = SentenceTransformer('all-MiniLM-L6-v2')  # 384 dimensions
+# OR for better quality:
+# model = SentenceTransformer('all-mpnet-base-v2')  # 768 dimensions
+C. Initialize Pinecone
+python
+import pinecone
+
+# Initialize Pinecone (free tier)
+pinecone.init(
+    api_key="your-pinecone-api-key",
+    environment="gcp-starter"  # free tier
+)
+
+# Create index
+index_name = "legal-knowledge"
+if index_name not in pinecone.list_indexes():
+    pinecone.create_index(
+        name=index_name,
+        dimension=384,  # Match embedding model dimension
+        metric="cosine"
+    )
+
+index = pinecone.Index(index_name)
+STEP 3: Create Embeddings & Store
+A. Convert Text to Vectors
+python
+import json
+
+# Load your legal data
+with open('ipc_sections.json', 'r', encoding='utf-8') as f:
+    legal_data = json.load(f)
+
+# Create embeddings and store
+for section in legal_data:
+    # Create searchable text
+    text = create_searchable_text(section)
+    
+    # Generate embedding
+    embedding = model.encode(text).tolist()
+    
+    # Prepare metadata
+    metadata = {
+        "section_id": section["section_id"],
+        "act": section["act"],
+        "section_number": section["section_number"],
+        "title_en": section["title"]["en"],
+        "description_en": section["description"]["en"],
+        "punishment": section["punishment"],
+        "category": section["category"],
+        "full_text": text
+    }
+    
+    # Store in Pinecone
+    index.upsert(
+        vectors=[
+            {
+                "id": section["section_id"],
+                "values": embedding,
+                "metadata": metadata
+            }
+        ]
+    )
+
+print("✅ All sections embedded and stored!")
+STEP 4: Build Retrieval Function
+A. Query Vector Database
+python
+def retrieve_relevant_sections(user_query, top_k=3):
+    """
+    Retrieve most relevant legal sections for user query
+    """
+    # Generate embedding for user query
+    query_embedding = model.encode(user_query).tolist()
+    
+    # Search Pinecone
+    results = index.query(
+        vector=query_embedding,
+        top_k=top_k,
+        include_metadata=True
+    )
+    
+    # Extract relevant sections
+    relevant_docs = []
+    for match in results['matches']:
+        relevant_docs.append({
+            "score": match['score'],
+            "section": match['metadata']['section_number'],
+            "act": match['metadata']['act'],
+            "text": match['metadata']['full_text']
+        })
+    
+    return relevant_docs
+B. Test Retrieval
+python
+# Test query
+query = "What is the punishment for cheating?"
+docs = retrieve_relevant_sections(query, top_k=3)
+
+for doc in docs:
+    print(f"Score: {doc['score']:.3f}")
+    print(f"Section: {doc['section']}")
+    print(f"Text: {doc['text'][:200]}...")
+    print("-" * 50)
+STEP 5: Integrate with LLM
+A. Set Up LLM
+python
+from openai import OpenAI
+# OR
+# import google.generativeai as genai
+
+# OpenAI
+client = OpenAI(api_key="your-openai-key")
+
+# OR Google Gemini (FREE)
+# genai.configure(api_key="your-gemini-key")
+# model = genai.GenerativeModel('gemini-pro')
+B. Create RAG Function
+python
+def legal_rag_query(user_question, language='en'):
+    """
+    Complete RAG pipeline: Retrieve + Generate
+    """
+    # Step 1: Retrieve relevant sections
+    relevant_docs = retrieve_relevant_sections(user_question, top_k=3)
+    
+    # Step 2: Create context from retrieved documents
+    context = "\n\n".join([
+        f"Legal Section {doc['section']}:\n{doc['text']}" 
+        for doc in relevant_docs
+    ])
+    
+    # Step 3: Create prompt for LLM
+    prompt = f"""You are a legal expert assistant for Indian law. 
+Answer the user's question based ONLY on the provided legal sections below.
+
+Legal Context:
+{context}
+
+User Question: {user_question}
+
+Instructions:
+- Answer in {language}
+- Be accurate and cite section numbers
+- If information is not in the context, say you don't have that information
+- Keep answer concise but complete
+
+Answer:"""
+
+    # Step 4: Get LLM response
+    response = client.chat.completions.create(
+        model="gpt-4",
+        messages=[
+            {"role": "system", "content": "You are a legal expert for Indian law."},
+            {"role": "user", "content": prompt}
+        ],
+        temperature=0.3  # Lower = more factual
+    )
+    
+    answer = response.choices[0].message.content
+    
+    # Step 5: Calculate confidence score
+    avg_score = sum(doc['score'] for doc in relevant_docs) / len(relevant_docs)
+    confidence = "HIGH" if avg_score > 0.7 else "MEDIUM" if avg_score > 0.5 else "LOW"
+    
+    return {
+        "answer": answer,
+        "confidence": confidence,
+        "confidence_score": avg_score,
+        "sources": [
+            f"{doc['act']} Section {doc['section']}" 
+            for doc in relevant_docs
+        ]
+    }
+STEP 6: Add Multilingual Support
+A. Language Detection
+python
+from langdetect import detect
+
+def detect_language(text):
+    try:
+        lang = detect(text)
+        # Map to your supported languages
+        if lang == 'hi':
+            return 'hindi'
+        elif lang == 'ta':
+            return 'tamil'
+        else:
+            return 'english'
+    except:
+        return 'english'
+B. Translation (if needed)
+python
+from googletrans import Translator
+
+translator = Translator()
+
+def translate_text(text, target_lang):
+    if target_lang == 'en':
+        return text
+    result = translator.translate(text, dest=target_lang)
+    return result.text
+C. Complete Multilingual RAG
+python
+def multilingual_legal_query(user_question):
+    # Detect language
+    user_lang = detect_language(user_question)
+    
+    # Translate to English for retrieval (if needed)
+    if user_lang != 'english':
+        english_query = translate_text(user_question, 'en')
+    else:
+        english_query = user_question
+    
+    # Get answer (RAG always works in English internally)
+    result = legal_rag_query(english_query, language='en')
+    
+    # Translate answer back to user's language
+    if user_lang != 'english':
+        lang_code = 'hi' if user_lang == 'hindi' else 'ta'
+        result['answer'] = translate_text(result['answer'], lang_code)
+    
+    return result
+STEP 7: Add Jurisdiction Filtering
+A. Enhanced Retrieval with Filters
+python
+def retrieve_with_jurisdiction(user_query, jurisdiction=None, top_k=3):
+    query_embedding = model.encode(user_query).tolist()
+    
+    # Build filter
+    filter_dict = {}
+    if jurisdiction:
+        filter_dict["jurisdiction"] = {"$in": [jurisdiction, "all-india"]}
+    
+    # Query with filter
+    results = index.query(
+        vector=query_embedding,
+        top_k=top_k,
+        include_metadata=True,
+        filter=filter_dict if filter_dict else None
+    )
+    
+    return results
+STEP 8: Create Flask API
+A. Simple API Endpoint
+python
+from flask import Flask, request, jsonify
+
+app = Flask(__name__)
+
+@app.route('/chat', methods=['POST'])
+def chat():
+    data = request.json
+    user_question = data.get('question')
+    jurisdiction = data.get('jurisdiction', None)
+    
+    # Process query
+    result = multilingual_legal_query(user_question)
+    
+    return jsonify({
+        "answer": result['answer'],
+        "confidence": result['confidence'],
+        "sources": result['sources']
+    })
+
+if __name__ == '__main__':
+    app.run(debug=True, port=5000)
+STEP 9: Testing
+Test Cases:
+python
+# Test 1: Simple query
+result = multilingual_legal_query("What is Section 420 IPC?")
+print(result)
+
+# Test 2: Hindi query
+result = multilingual_legal_query("धोखाधड़ी की सजा क्या है?")
+print(result)
+
+# Test 3: Tamil query
+result = multilingual_legal_query("மோசடிக்கான தண்டனை என்ன?")
+print(result)
+
+# Test 4: Complex query
+result = multilingual_legal_query("Can I file a consumer complaint online?")
+print(result)
+```
+
+---
+
+## **COMPLETE FOLDER STRUCTURE**
+```
+legal-chatbot/
+├── data/
+│   ├── ipc_sections.json
+│   ├── it_act_sections.json
+│   ├── case_laws.json
+│   └── templates/
+├── scripts/
+│   ├── embed_data.py          # STEP 3
+│   ├── test_retrieval.py      # STEP 4
+│   └── test_rag.py            # STEP 5
+├── app/
+│   ├── __init__.py
+│   ├── rag_pipeline.py        # Main RAG logic
+│   ├── embeddings.py          # Embedding functions
+│   ├── retrieval.py           # Retrieval functions
+│   └── api.py                 # Flask API
+├── requirements.txt
+└── README.md
+KEY REQUIREMENTS.TXT
+txt
+flask==3.0.0
+sentence-transformers==2.2.2
+pinecone-client==2.2.4
+langchain==0.1.0
+openai==1.6.1
+langdetect==1.0.9
+googletrans==4.0.0rc1
+python-dotenv==1.0.0
+QUICK START COMMANDS
+bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Embed your data
+python scripts/embed_data.py
+
+# 3. Test retrieval
+python scripts/test_retrieval.py
+
+# 4. Test RAG
+python scripts/test_rag.py
+
+# 5. Run API
+python app/api.py
+CONFIDENCE SCORING LOGIC
+python
+def calculate_confidence(retrieval_scores, query_type):
+    avg_score = sum(retrieval_scores) / len(retrieval_scores)
+    
+    # High confidence: Direct statute match
+    if avg_score > 0.75 and query_type == "statute":
+        return "HIGH", avg_score
+    
+    # Medium: Case law or general legal principle
+    elif avg_score > 0.55:
+        return "MEDIUM", avg_score
+    
+    # Low: Uncertain or insufficient context
+    else:
+        return "LOW", avg_score
+FOR HACKATHON DEMO
+Minimal Working Version:
+✅ 100 IPC sections embedded
+✅ Basic retrieval working
+✅ English Q&A functional
+✅ Hindi translation (even if basic)
+✅ Confidence score displayed
+Time Allocation:
+Jan 25: Embed data (Steps 1-3)
+Jan 26: Build retrieval (Step 4)
+Jan 27-28: Integrate LLM (Step 5-6)
+Jan 29: API + Testing (Steps 7-9)
+Jan 30-31: Debug + Multilingual
+Feb 1: Polish + Demo prep
+Want me to provide the complete Python scripts for any specific step?
+
+I have the source data with me. They are in the form of FAQs...what you have done is also great...first guide me as to how to structure my data
+
+7:11 PM
+📊 How to Structure FAQ Data for RAG Pipeline
+OPTION 1: Keep FAQ Format (Recommended for Speed)
+Best for: Quick hackathon implementation
+Structure:
+json
+{
+  "faqs": [
+    {
+      "id": "faq_001",
+      "question": {
+        "en": "What is Section 420 IPC?",
+        "hi": "धारा 420 आईपीसी क्या है?",
+        "ta": "பிரிவு 420 ஐபிசி என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Section 420 IPC deals with cheating and dishonestly inducing delivery of property. The punishment is imprisonment up to 7 years and fine.",
+        "hi": "धारा 420 आईपीसी धोखाधड़ी और बेईमानी से संपत्ति की डिलीवरी से संबंधित है। सजा 7 साल तक की कैद और जुर्माना है।",
+        "ta": "பிரிவு 420 ஐபிசி மோசடி மற்றும் நேர்மையற்ற முறையில் சொத்து ஒப்படைப்பு குறித்தது. தண்டனை 7 ஆண்டுகள் வரை சிறை மற்றும் அபராதம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "act": "Indian Penal Code",
+        "section": "420",
+        "jurisdiction": "all-india",
+        "keywords": ["cheating", "fraud", "property", "धोखाधड़ी", "மோசடி"],
+        "related_sections": ["415", "417", "419"]
+      }
+    },
+    {
+      "id": "faq_002",
+      "question": {
+        "en": "How do I file a cyber crime complaint?",
+        "hi": "मैं साइबर अपराध की शिकायत कैसे दर्ज करूं?",
+        "ta": "நான் இணைய குற்றத்தை எவ்வாறு புகார் செய்வது?"
+      },
+      "answer": {
+        "en": "Visit cybercrime.gov.in, click 'Report', select complaint type, fill details, upload evidence, and submit. You'll receive an acknowledgment number.",
+        "hi": "cybercrime.gov.in पर जाएं, 'रिपोर्ट' पर क्लिक करें, शिकायत का प्रकार चुनें, विवरण भरें, सबूत अपलोड करें और सबमिट करें। आपको एक पावती संख्या मिलेगी।",
+        "ta": "cybercrime.gov.in என்ற இணையதளத்திற்குச் செல்லவும், 'புகார்' என்பதைக் கிளிக் செய்யவும், புகார் வகையைத் தேர்ந்தெடுக்கவும், விவரங்களை நிரப்பவும், ஆதாரங்களை பதிவேற்றவும் மற்றும் சமர்ப்பிக்கவும்."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "act": "Information Technology Act",
+        "section": "general_procedure",
+        "jurisdiction": "all-india",
+        "keywords": ["cyber crime", "complaint", "online", "साइबर अपराध", "இணைய குற்றம்"],
+        "related_topics": ["it_act", "cyber_cell"]
+      }
+    }
+  ]
+}
+Why This Works:
+✅ Already in Q&A format (natural for chatbot)
+✅ Multilingual from the start
+✅ Easy to add more FAQs
+✅ Can embed both questions AND answers
+
+OPTION 2: Hybrid Structure (Better Long-term)
+Best for: More comprehensive system
+Structure:
+json
+{
+  "knowledge_base": {
+    "statutes": [
+      {
+        "id": "ipc_420",
+        "act": "Indian Penal Code",
+        "section": "420",
+        "title": {
+          "en": "Cheating and dishonestly inducing delivery of property",
+          "hi": "धोखाधड़ी और बेईमानी से संपत्ति की डिलीवरी",
+          "ta": "மோசடி மற்றும் நேர்மையற்ற முறையில் சொத்து ஒப்படைப்பு"
+        },
+        "description": {
+          "en": "Whoever cheats and thereby dishonestly induces...",
+          "hi": "जो कोई धोखा देता है...",
+          "ta": "யார் ஏமாற்றுகிறார்..."
+        },
+        "punishment": "7 years imprisonment and fine",
+        "related_faqs": ["faq_001", "faq_045"]
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq_001",
+        "question": {...},
+        "answer": {...},
+        "references": ["ipc_420", "ipc_415"]
+      }
+    ],
+    "procedures": [
+      {
+        "id": "proc_001",
+        "title": "How to file cyber crime complaint",
+        "steps": [...],
+        "related_faqs": ["faq_002"]
+      }
+    ]
+  }
+}
+```
+
+---
+
+## **MY RECOMMENDATION FOR YOUR HACKATHON**
+
+### **Use OPTION 1 (FAQ Format) Because:**
+
+1. ✅ You already have FAQs
+2. ✅ Faster to implement
+3. ✅ More natural for Q&A chatbot
+4. ✅ Already multilingual
+5. ✅ Can always enhance later
+
+---
+
+## **DATA ORGANIZATION STRATEGY**
+
+### **Create Multiple FAQ Files by Category:**
+```
+data/
+├── faqs_criminal_law.json       # IPC, CrPC related
+├── faqs_cyber_crime.json        # IT Act, cyber complaints
+├── faqs_civil_law.json          # Contract, property disputes
+├── faqs_family_law.json         # Marriage, divorce, custody
+├── faqs_consumer_law.json       # Consumer complaints
+├── faqs_procedures.json         # How to file complaints, court procedures
+└── faqs_general.json            # General legal awareness
+Benefits:
+Easier to manage
+Can load selectively
+Better organized
+Easy to update
+ENHANCED FAQ STRUCTURE (Recommended)
+json
+{
+  "category": "criminal_law",
+  "source": "Indian Penal Code",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "faqs": [
+    {
+      "id": "faq_ipc_420",
+      "question": {
+        "en": "What is Section 420 IPC?",
+        "hi": "धारा 420 आईपीसी क्या है?",
+        "ta": "பிரிவு 420 ஐபிசி என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Section 420 IPC deals with cheating and dishonestly inducing delivery of property. The punishment is imprisonment up to 7 years and fine.",
+        "hi": "धारा 420 आईपीसी धोखाधड़ी और बेईमानी से संपत्ति की डिलीवरी से संबंधित है। सजा 7 साल तक की कैद और जुर्माना है।",
+        "ta": "பிரிவு 420 ஐபிசி மோசடி மற்றும் நேர்மையற்ற முறையில் சொத்து ஒப்படைப்பு குறித்தது. தண்டனை 7 ஆண்டுகள் வரை சிறை மற்றும் அபராதம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "fraud",
+        "act": "Indian Penal Code",
+        "section": "420",
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["cheating", "fraud", "property", "dishonest", "420"],
+          "hi": ["धोखाधड़ी", "जालसाजी", "संपत्ति", "बेईमान"],
+          "ta": ["மோசடி", "வஞ்சகம்", "சொத்து", "நேர்மையற்ற"]
+        },
+        "related_sections": ["415", "417", "419"],
+        "related_faqs": ["faq_ipc_415", "faq_ipc_417"],
+        "confidence_level": "high",
+        "source_type": "statute"
+      },
+      "examples": [
+        {
+          "en": "A person sells fake gold claiming it's real - this is cheating under Section 420.",
+          "hi": "एक व्यक्ति नकली सोना बेचता है और दावा करता है कि यह असली है - यह धारा 420 के तहत धोखाधड़ी है।",
+          "ta": "ஒரு நபர் போலி தங்கத்தை உண்மையானது என்று விற்பனை செய்தால் - இது பிரிவு 420 இன் கீழ் மோசடி ஆகும்."
+        }
+      ],
+      "follow_up_questions": [
+        "What is the difference between 420 and 406?",
+        "How to file a cheating complaint?",
+        "Is online fraud covered under 420?"
+      ]
+    },
+    {
+      "id": "faq_cyber_complaint",
+      "question": {
+        "en": "How do I file a cyber crime complaint online?",
+        "hi": "मैं ऑनलाइन साइबर अपराध की शिकायत कैसे दर्ज करूं?",
+        "ta": "நான் ஆன்லைனில் இணைய குற்றத்தை எவ்வாறு புகார் செய்வது?"
+      },
+      "answer": {
+        "en": "Step 1: Visit https://cybercrime.gov.in\nStep 2: Click on 'Report Other Cyber Crime'\nStep 3: Select complaint category (financial fraud, hacking, etc.)\nStep 4: Fill in your details and incident description\nStep 5: Upload supporting documents/screenshots\nStep 6: Submit and note your acknowledgment number",
+        "hi": "चरण 1: https://cybercrime.gov.in पर जाएं\nचरण 2: 'अन्य साइबर अपराध की रिपोर्ट करें' पर क्लिक करें\nचरण 3: शिकायत श्रेणी चुनें (वित्तीय धोखाधड़ी, हैकिंग, आदि)\nचरण 4: अपना विवरण और घटना विवरण भरें\nचरण 5: सहायक दस्तावेज/स्क्रीनशॉट अपलोड करें\nचरण 6: सबमिट करें और अपनी पावती संख्या नोट करें",
+        "ta": "படி 1: https://cybercrime.gov.in என்ற இணையதளத்திற்குச் செல்லவும்\nபடி 2: 'பிற இணைய குற்றத்தைப் புகாரளிக்கவும்' என்பதைக் கிளிக் செய்யவும்\nபடி 3: புகார் வகையைத் தேர்ந்தெடுக்கவும் (நிதி மோசடி, ஹேக்கிங், போன்றவை)\nபடி 4: உங்கள் விவரங்கள் மற்றும் சம்பவ விவரிப்பை நிரப்பவும்\nபடி 5: ஆதரவு ஆவணங்கள்/திரை பிடிப்புகளை பதிவேற்றவும்\nபடி 6: சமர்ப்பித்து உங்கள் ஒப்புகை எண்ணைக் குறித்துக் கொள்ளுங்கள்"
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "procedure",
+        "act": "Information Technology Act",
+        "section": "complaint_procedure",
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["cyber crime", "online complaint", "report", "cybercrime portal"],
+          "hi": ["साइबर अपराध", "ऑनलाइन शिकायत", "रिपोर्ट"],
+          "ta": ["இணைய குற்றம்", "ஆன்லைன் புகார்", "அறிக்கை"]
+        },
+        "related_sections": ["IT_Act_66", "IT_Act_66C", "IT_Act_66D"],
+        "related_faqs": ["faq_cyber_types", "faq_cyber_evidence"],
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "portal_link": "https://cybercrime.gov.in",
+        "helpline": "1930"
+      },
+      "important_notes": {
+        "en": [
+          "Keep all evidence (screenshots, emails, transaction details)",
+          "File complaint within reasonable time",
+          "You can track complaint status using acknowledgment number"
+        ],
+        "hi": [
+          "सभी सबूत रखें (स्क्रीनशॉट, ईमेल, लेनदेन विवरण)",
+          "उचित समय के भीतर शिकायत दर्ज करें",
+          "आप पावती संख्या का उपयोग करके शिकायत की स्थिति को ट्रैक कर सकते हैं"
+        ],
+        "ta": [
+          "அனைத்து ஆதாரங்களையும் வைத்திருங்கள் (திரை பிடிப்புகள், மின்னஞ்சல்கள், பரிவர்த்தனை விவரங்கள்)",
+          "நியாயமான காலத்திற்குள் புகார் அளிக்கவும்",
+          "நீங்கள் ஒப்புகை எண்ணைப் பயன்படுத்தி புகார் நிலையைக் கண்காணிக்கலாம்"
+        ]
+      }
+    }
+  ]
+}
+WHAT TO DO WITH YOUR EXISTING FAQ DATA
+Step 1: Audit Your Data
+Create a spreadsheet:
+
+ID	Question (EN)	Answer (EN)	Category	Has HI?	Has TA?	Quality
+1	What is 420?	Cheating...	Criminal	Yes	No	High
+2	Cyber complaint?	Visit...	Cyber	Yes	Yes	High
+Step 2: Categorize
+Group your FAQs into:
+
+Criminal Law (IPC, CrPC)
+Cyber Crime (IT Act)
+Civil Law (Contracts, Property)
+Family Law (Marriage, Divorce)
+Consumer Law
+Procedures (How-to guides)
+General
+Step 3: Enhance Missing Fields
+For each FAQ, add:
+
+Keywords (for better search)
+Category/Subcategory
+Related sections
+Jurisdiction (all-india vs state-specific)
+Confidence level (how reliable is this answer)
+Step 4: Fill Language Gaps
+Priority:
+
+English: All FAQs (100%)
+Hindi: Top 50-100 FAQs (critical ones)
+Tamil: Top 30-50 FAQs (most common questions)
+Use Google Translate for now, mark them as "machine_translated": true
+
+PYTHON SCRIPT TO STRUCTURE YOUR DATA
+python
+import json
+
+def structure_faq(raw_faq):
+    """
+    Convert your raw FAQ to structured format
+    """
+    structured = {
+        "id": raw_faq.get("id", f"faq_{hash(raw_faq['question_en'])}"),
+        "question": {
+            "en": raw_faq["question_en"],
+            "hi": raw_faq.get("question_hi", ""),
+            "ta": raw_faq.get("question_ta", "")
+        },
+        "answer": {
+            "en": raw_faq["answer_en"],
+            "hi": raw_faq.get("answer_hi", ""),
+            "ta": raw_faq.get("answer_ta", "")
+        },
+        "metadata": {
+            "category": raw_faq.get("category", "general"),
+            "subcategory": raw_faq.get("subcategory", ""),
+            "act": raw_faq.get("act", ""),
+            "section": raw_faq.get("section", ""),
+            "jurisdiction": raw_faq.get("jurisdiction", "all-india"),
+            "keywords": {
+                "en": extract_keywords(raw_faq["question_en"] + " " + raw_faq["answer_en"])
+            },
+            "confidence_level": "high",  # or calculate based on source
+            "source_type": raw_faq.get("source_type", "faq")
+        }
+    }
+    return structured
+
+def extract_keywords(text):
+    """Simple keyword extraction"""
+    # Remove common words, split, take important ones
+    stop_words = {"is", "the", "a", "an", "what", "how", "when", "where"}
+    words = text.lower().split()
+    keywords = [w for w in words if w not in stop_words and len(w) > 3]
+    return list(set(keywords))[:10]  # Top 10 unique keywords
+
+# Example usage
+raw_faqs = [
+    {
+        "question_en": "What is Section 420 IPC?",
+        "answer_en": "Section 420 deals with cheating...",
+        "category": "criminal_law",
+        "act": "Indian Penal Code",
+        "section": "420"
+    }
+]
+
+structured_faqs = [structure_faq(faq) for faq in raw_faqs]
+
+# Save
+with open('structured_faqs.json', 'w', encoding='utf-8') as f:
+    json.dump({"faqs": structured_faqs}, f, ensure_ascii=False, indent=2)
+FINAL RECOMMENDATION
+For Your Hackathon:
+✅ Use Option 1 (FAQ Format) - simplest
+✅ Organize into category-wise JSON files
+✅ Add metadata (category, keywords, related sections)
+✅ Ensure English is complete (100% coverage)
+✅ Add Hindi/Tamil for top 50 FAQs minimum
+✅ Include examples where possible
+Time Allocation:
+Today (Jan 24): Structure 50 FAQs properly
+Jan 25: Complete 100 FAQs with metadata
+Jan 26: Add Hindi translations (top 50)
+Jan 27: Add Tamil translations (top 30)
+Jan 28: Test with RAG pipeline
+Want me to help you convert your existing FAQ data to this structured format? Share a sample and I'll create the conversion script!
+
+
+"What is the punishment for murder?" "கொலைக்கான தண்டனை என்ன?" "हत्या के लिए क्या सजा है?" "What counts as 'Attempt to Murder'?" "கொலை முயற்சி என்றால் என்ன?" "हत्या के प्रयास का क्या मतलब है?" "What is the law against Dowry Death?" "வரதட்சணை மரணம் குறித்த சட்டம் என்ன?" "दहेज मृत्यु के खिलाफ
+
+pasted
+
+
+Simple Legal Answer (BNS/IPC) Murder (IPC 302 / BNS 103): It is punishable by death or life imprisonment and a fine. கொலை (IPC 302 / BNS 103): இதற்கு மரண தண்டனை அல்லது ஆயுள் தண்டனை மற்றும் அபராதம் விதிக்கப்படும். हत्या (IPC 302 / BNS 103): इसमें मृत्युदंड या आजीवन कारावास और जुर्माने का प्रावधान
+
+pasted
+
+I have given the questions and answers in legal status and acts
+
+json format for this
+
+I will share the questions for rest of it later'
+
+7:28 PM
+📋 Structured JSON Format for Your FAQ Data
+Complete JSON Structure:
+json
+{
+  "category": "criminal_law",
+  "source": "Indian Penal Code & Bharatiya Nyaya Sanhita",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 14,
+  "faqs": [
+    {
+      "id": "faq_murder_001",
+      "question": {
+        "en": "What is the punishment for murder?",
+        "hi": "हत्या के लिए क्या सजा है?",
+        "ta": "கொலைக்கான தண்டனை என்ன?"
+      },
+      "answer": {
+        "en": "Murder (IPC 302 / BNS 103): It is punishable by death or life imprisonment and a fine.",
+        "hi": "हत्या (IPC 302 / BNS 103): इसमें मृत्युदंड या आजीवन कारावास और जुर्माने का प्रावधान है।",
+        "ta": "கொலை (IPC 302 / BNS 103): இதற்கு மரண தண்டனை அல்லது ஆயுள் தண்டனை மற்றும் அபராதம் விதிக்கப்படும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "302",
+          "bns": "103"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["murder", "death penalty", "life imprisonment", "302", "103"],
+          "hi": ["हत्या", "मृत्युदंड", "आजीवन कारावास"],
+          "ta": ["கொலை", "மரண தண்டனை", "ஆயுள் தண்டனை"]
+        },
+        "punishment": "death penalty or life imprisonment and fine",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_attempt_murder_002",
+      "question": {
+        "en": "What counts as 'Attempt to Murder'?",
+        "hi": "हत्या के प्रयास का क्या मतलब है?",
+        "ta": "கொலை முயற்சி என்றால் என்ன?"
+      },
+      "answer": {
+        "en": "Attempt to Murder (IPC 307 / BNS 109): If you do an act with the intent to kill, but the person survives, you can face up to 10 years or life in jail.",
+        "hi": "हत्या का प्रयास (IPC 307 / BNS 109): यदि आप मारने की नीयत से कोई कार्य करते हैं और व्यक्ति बच जाता है, तो 10 साल या आजीवन कारावास हो सकता है।",
+        "ta": "கொலை முயற்சி (IPC 307 / BNS 109): கொல்லும் நோக்கத்துடன் ஒரு செயலைச் செய்து, அந்த நபர் உயிர் பிழைத்தால், 10 ஆண்டுகள் அல்லது ஆயுள் தண்டனை விதிக்கப்படலாம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "307",
+          "bns": "109"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["attempt to murder", "intent to kill", "307", "109"],
+          "hi": ["हत्या का प्रयास", "मारने की नीयत"],
+          "ta": ["கொலை முயற்சி", "கொல்லும் நோக்கம்"]
+        },
+        "punishment": "up to 10 years or life imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_dowry_death_003",
+      "question": {
+        "en": "What is the law against Dowry Death?",
+        "hi": "दहेज मृत्यु के खिलाफ क्या कानून है?",
+        "ta": "வரதட்சணை மரணம் குறித்த சட்டம் என்ன?"
+      },
+      "answer": {
+        "en": "Dowry Death (IPC 304B / BNS 80): If a woman dies within 7 years of marriage due to harassment for dowry, it is a crime with a minimum 7-year sentence.",
+        "hi": "दहेज मृत्यु (IPC 304B / BNS 80): यदि शादी के 7 साल के भीतर दहेज के लिए प्रताड़ना के कारण महिला की मृत्यु होती है, तो यह न्यूनतम 7 साल की सजा वाला अपराध है।",
+        "ta": "வரதட்சணை மரணம் (IPC 304B / BNS 80): திருமணமான 7 ஆண்டுகளுக்குள் வரதட்சணை கொடுமையால் பெண் இறந்தால், அது குற்றம். இதற்கு குறைந்தது 7 ஆண்டுகள் தண்டனை உண்டு."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "women_protection",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "304B",
+          "bns": "80"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["dowry death", "harassment", "marriage", "304B", "80"],
+          "hi": ["दहेज मृत्यु", "प्रताड़ना", "शादी"],
+          "ta": ["வரதட்சணை மரணம்", "கொடுமை", "திருமணம்"]
+        },
+        "punishment": "minimum 7 years imprisonment",
+        "related_sections": ["498A", "306"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_abetment_suicide_004",
+      "question": {
+        "en": "Can I be punished for driving someone to suicide?",
+        "hi": "क्या किसी को आत्महत्या के लिए उकसाना अपराध है?",
+        "ta": "ஒருவரை தற்கொலைக்குத் தூண்டுவது குற்றமா?"
+      },
+      "answer": {
+        "en": "Abetment of Suicide (IPC 306 / BNS 108): Yes, if you instigate or help someone commit suicide, you can face up to 10 years in prison.",
+        "hi": "आत्महत्या के लिए उकसाना (IPC 306 / BNS 108): हाँ, यदि आप किसी को आत्महत्या के लिए उकसाते हैं, तो आपको 10 साल तक की जेल हो सकती है।",
+        "ta": "தற்கொலைக்குத் தூண்டுதல் (IPC 306 / BNS 108): ஆம், ஒருவரை தற்கொலைக்குத் தூண்டினால் 10 ஆண்டுகள் வரை சிறைத்தண்டனை கிடைக்கலாம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "306",
+          "bns": "108"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["suicide", "abetment", "instigate", "306", "108"],
+          "hi": ["आत्महत्या", "उकसाना"],
+          "ta": ["தற்கொலை", "தூண்டுதல்"]
+        },
+        "punishment": "up to 10 years imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_death_negligence_005",
+      "question": {
+        "en": "What happens if someone causes death by negligence (like an accident)?",
+        "hi": "लापरवाही से मौत (जैसे दुर्घटना) होने पर क्या होता है?",
+        "ta": "கவனக்குறைவால் மரணம் ஏற்படுத்தினால் என்ன நடக்கும்?"
+      },
+      "answer": {
+        "en": "Death by Negligence (IPC 304A / BNS 106): Causing death by a rash or negligent act is a crime. (Note: BNS 106 has increased penalties for hit-and-run).",
+        "hi": "लापरवाही से मौत (IPC 304A / BNS 106): उतावलेपन या लापरवाही से किसी की जान लेना अपराध है।",
+        "ta": "கவனக்குறைவால் மரணம் (IPC 304A / BNS 106): அஜாக்கிரதையாகச் செயல்பட்டு மரணத்தை ஏற்படுத்தினால் அது தண்டனைக்குரிய குற்றமாகும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "offenses_against_person",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "304A",
+          "bns": "106"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["negligence", "accident", "rash act", "304A", "106", "hit-and-run"],
+          "hi": ["लापरवाही", "दुर्घटना"],
+          "ta": ["கவனக்குறைவு", "விபத்து"]
+        },
+        "punishment": "imprisonment and fine (increased for hit-and-run under BNS)",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium",
+        "important_note": "BNS 106 has increased penalties for hit-and-run cases"
+      }
+    },
+    {
+      "id": "faq_theft_006",
+      "question": {
+        "en": "Someone stole my phone. Which section applies?",
+        "hi": "किसी ने मेरा फोन चुरा लिया। कौन सी धारा लगेगी?",
+        "ta": "யாரோ என் போனை திருடிவிட்டார்கள். எந்தப் பிரிவு பொருந்தும்?"
+      },
+      "answer": {
+        "en": "Theft (IPC 378/379 / BNS 303): Taking movable property without consent. Punishable by up to 3 years in jail.",
+        "hi": "चोरी (IPC 378/379 / BNS 303): बिना अनुमति के संपत्ति लेना। इसमें 3 साल तक की जेल हो सकती है।",
+        "ta": "திருட்டு (IPC 378/379 / BNS 303): அனுமதியின்றி ஒருவரது பொருளை எடுப்பது குற்றம். இதற்கு 3 ஆண்டுகள் வரை சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "property_offenses",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "378/379",
+          "bns": "303"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["theft", "stolen", "phone", "property", "378", "379", "303"],
+          "hi": ["चोरी", "फोन"],
+          "ta": ["திருட்டு", "போன்"]
+        },
+        "punishment": "up to 3 years imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium"
+      }
+    },
+    {
+      "id": "faq_cheating_007",
+      "question": {
+        "en": "Someone cheated me in a business deal. Is it a crime?",
+        "hi": "किसी ने व्यापार में मुझे धोखा दिया। क्या यह अपराध है?",
+        "ta": "தொழிலில் ஒருவர் என்னை ஏமாற்றிவிட்டார். இது குற்றமா?"
+      },
+      "answer": {
+        "en": "Cheating (IPC 415/420 / BNS 318): Yes, deceiving someone to deliver property or money is cheating, punishable by up to 7 years.",
+        "hi": "धोखाधड़ी (IPC 415/420 / BNS 318): हाँ, किसी को झांसा देकर संपत्ति या पैसा लेना धोखाधड़ी है, जिसमें 7 साल तक की सजा है।",
+        "ta": "ஏமாற்றுதல் (IPC 415/420 / BNS 318): ஆம், ஒருவரை ஏமாற்றி பணம் அல்லது சொத்தைப் பறிப்பது குற்றம். இதற்கு 7 ஆண்டுகள் வரை சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "fraud",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "415/420",
+          "bns": "318"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["cheating", "fraud", "business", "deceive", "420", "318"],
+          "hi": ["धोखाधड़ी", "व्यापार"],
+          "ta": ["ஏமாற்றுதல்", "தொழில்"]
+        },
+        "punishment": "up to 7 years imprisonment",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_extortion_008",
+      "question": {
+        "en": "What is the law against 'Extortion'?",
+        "hi": "जबरन वसूली (Extortion) के खिलाफ क्या कानून है?",
+        "ta": "மிரட்டிப் பணம் பறித்தல் குறித்த சட்டம் என்ன?"
+      },
+      "answer": {
+        "en": "Extortion (IPC 383 / BNS 308): Forcing someone to give money or property by threatening them with injury is a crime.",
+        "hi": "जबरन वसूली (IPC 383 / BNS 308): किसी को डरा-धमकाकर पैसा या संपत्ति वसूलना अपराध है।",
+        "ta": "பணம் பறித்தல் (IPC 383 / BNS 308): ஒருவரை காயப்படுத்துவதாக மிரட்டி பணம் அல்லது சொத்தைப் பறிப்பது குற்றமாகும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "property_offenses",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "383",
+          "bns": "308"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["extortion", "threat", "force", "money", "383", "308"],
+          "hi": ["जबरन वसूली", "धमकी"],
+          "ta": ["மிரட்டல்", "பணம் பறித்தல்"]
+        },
+        "punishment": "imprisonment and fine",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_498a_009",
+      "question": {
+        "en": "What is Section 498A about?",
+        "hi": "धारा 498A किस बारे में है?",
+        "ta": "பிரிவு 498A எதைப் பற்றியது?"
+      },
+      "answer": {
+        "en": "Cruelty by Husband (IPC 498A / BNS 85): It protects women from mental or physical cruelty by their husband or his relatives.",
+        "hi": "पति द्वारा क्रूरता (IPC 498A / BNS 85): यह महिलाओं को उनके पति या रिश्तेदारों द्वारा की जाने वाली मानसिक या शारीरिक क्रूरता से बचाता है।",
+        "ta": "கணவன் கொடுமை (IPC 498A / BNS 85): கணவன் அல்லது அவரது உறவினர்கள் பெண்ணை மன ரீதியாகவோ உடல் ரீதியாகவோ கொடுமைப்படுத்துவதிலிருந்து இது பாதுகாக்கிறது."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "women_protection",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "498A",
+          "bns": "85"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["cruelty", "husband", "women protection", "498A", "85"],
+          "hi": ["क्रूरता", "पति", "महिला संरक्षण"],
+          "ta": ["கொடுமை", "கணவன்", "பெண் பாதுகாப்பு"]
+        },
+        "punishment": "imprisonment up to 3 years and fine",
+        "related_sections": ["304B", "406"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_modesty_010",
+      "question": {
+        "en": "Is it a crime to insult a woman's modesty?",
+        "hi": "क्या किसी महिला की गरिमा का अपमान करना अपराध है?",
+        "ta": "ஒரு பெண்ணின் கண்ணியத்தை அவமதிப்பது குற்றமா?"
+      },
+      "answer": {
+        "en": "Outraging Modesty (IPC 354 / BNS 74): Yes, using force or assault to insult a woman's modesty is a serious crime.",
+        "hi": "महिला की गरिमा का अपमान (IPC 354 / BNS 74): हाँ, किसी महिला की लज्जा भंग करने के इरादे से हमला या बल प्रयोग करना गंभीर अपराध है।",
+        "ta": "கண்ணியத்திற்குப் பங்கம் (IPC 354 / BNS 74): ஆம், ஒரு பெண்ணின் கண்ணியத்தைக் குலைக்கும் வகையில் செயல்படுவது பெரும் குற்றமாகும்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "women_protection",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "354",
+          "bns": "74"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["modesty", "women", "assault", "354", "74"],
+          "hi": ["गरिमा", "महिला", "हमला"],
+          "ta": ["கண்ணியம்", "பெண்", "தாக்குதல்"]
+        },
+        "punishment": "imprisonment and fine",
+        "related_sections": ["375", "376", "509"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_defamation_011",
+      "question": {
+        "en": "Can I sue someone for Defamation if they lie about me?",
+        "hi": "अगर कोई मेरे बारे में झूठ बोलता है, तो क्या मैं मानहानि का केस कर सकता हूँ?",
+        "ta": "யாராவது என்னைப் பற்றி பொய் கூறினால் அவதூறு வழக்கு தொடரலாமா?"
+      },
+      "answer": {
+        "en": "Defamation (IPC 499/500 / BNS 356): Yes, if someone damages your reputation by spreading lies, you can file a case for defamation.",
+        "hi": "मानहानि (IPC 499/500 / BNS 356): हाँ, यदि कोई झूठ फैलाकर आपकी प्रतिष्ठा को नुकसान पहुंचाता है, तो आप मानहानि का मुकदमा कर सकते हैं।",
+        "ta": "அவதூறு (IPC 499/500 / BNS 356): ஆம், பொய்களைப் பரப்பி உங்கள் நற்பெயரைக் கெடுத்தால் அவர்கள் மீது அவதூறு வழக்கு தொடரலாம்."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "defamation",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "499/500",
+          "bns": "356"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["defamation", "lies", "reputation", "499", "500", "356"],
+          "hi": ["मानहानि", "झूठ", "प्रतिष्ठा"],
+          "ta": ["அவதூறு", "பொய்", "நற்பெயர்"]
+        },
+        "punishment": "imprisonment up to 2 years or fine or both",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium",
+        "important_note": "Defamation is a bailable offense requiring court complaint"
+      }
+    },
+    {
+      "id": "faq_self_defence_012",
+      "question": {
+        "en": "Do I have a right to defend myself physically?",
+        "hi": "क्या मुझे शारीरिक रूप से अपनी रक्षा करने का अधिकार है?",
+        "ta": "என்னைத் தற்காத்துக் கொள்ள எனக்கு உரிமை உண்டா?"
+      },
+      "answer": {
+        "en": "Private Defence (IPC 96-106 / BNS 34-44): Yes, the law allows you to use reasonable force to protect your body or property from a crime.",
+        "hi": "निजी प्रतिरक्षा (IPC 96-106 / BNS 34-44): हाँ, कानून आपको अपने शरीर या संपत्ति की रक्षा के लिए उचित बल प्रयोग करने की अनुमति देता है।",
+        "ta": "தற்காப்பு உரிமை (IPC 96-106 / BNS 34-44): ஆம், உங்களையோ உங்கள் சொத்தையோ காப்பாற்றிக் கொள்ள நியாயமான பலத்தைப் பயன்படுத்த சட்டம் அனுமதிக்கிறது."
+      },
+      "metadata": {
+        "category": "criminal_law",
+        "subcategory": "self_defence",
+        "act": "Indian Penal Code / Bharatiya Nyaya Sanhita",
+        "sections": {
+          "ipc": "96-106",
+          "bns": "34-44"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["self defence", "private defence", "reasonable force", "96", "106", "34", "44"],
+          "hi": ["निजी प्रतिरक्षा", "आत्मरक्षा"],
+          "ta": ["தற்காப்பு", "நியாயமான பலம்"]
+        },
+        "punishment": "N/A (right, not offense)",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "N/A",
+        "important_note": "Force must be reasonable and proportionate to the threat"
+      }
+    }
+  ]
+}
+Save this as: criminal_law_faqs.json
+Python Script to Generate This JSON:
+python
+import json
+
+def create_faq_json():
+    faqs_data = {
+        "category": "criminal_law",
+        "source": "Indian Penal Code & Bharatiya Nyaya Sanhita",
+        "language_support": ["en", "hi", "ta"],
+        "last_updated": "2025-01-24",
+        "total_faqs": 14,
+        "faqs": [
+            # Copy the complete faqs array from above
+        ]
+    }
+    
+    # Save to file
+    with open('criminal_law_faqs.json', 'w', encoding='utf-8') as f:
+        json.dump(faqs_data, f, ensure_ascii=False, indent=2)
+    
+    print("✅ JSON file created: criminal_law_faqs.json")
+
+if __name__ == "__main__":
+    create_faq_json()
+Next Steps:
+✅ Save the JSON above as criminal_law_faqs.json
+✅ Send me the next batch of Q&A (cyber crime, civil law, etc.)
+✅ I'll create similar JSON files for each category
+✅ Then we'll embed all of them into your RAG pipeline
+Ready for the next batch! Send me your cyber crime Q&As when ready.
+
+
+Simple Legal Answer (BNSS/CrPC) Anticipatory Bail (BNSS 482 / CrPC 438): Yes, you can apply for bail before arrest through the Sessions Court or High Court if you anticipate a false arrest. முன்பிணை (BNSS 482 / CrPC 438): ஆம், கைது செய்யப்படுவதற்கு முன்பே நீங்கள் நீதிமன்றத்தில் 'முன்பிணை' விண்ணப்ப
+
+pasted
+
+
+User's Question (FAQ) "My social media account was hacked. Is it a crime?" "எனது சமூக ஊடகக் கணக்கு ஹேக் செய்யப்பட்டுள்ளது. இது குற்றமா?" "क्या मेरा सोशल मीडिया अकाउंट हैक होना अपराध है?" User's Question (FAQ) "Someone is using my password or OTP to steal money. What can I do?" "யாரோ எனது கடவ
+
+pasted
+
+
+Simple Legal Answer (BNSS/CrPC) Anticipatory Bail (BNSS 482 / CrPC 438): Yes, you can apply for bail before arrest through the Sessions Court or High Court if you anticipate a false arrest. முன்பிணை (BNSS 482 / CrPC 438): ஆம், கைது செய்யப்படுவதற்கு முன்பே நீங்கள் நீதிமன்றத்தில் 'முன்பிணை' விண்ணப்ப
+
+pasted
+
+
+User's Question (FAQ) "What makes an agreement a legal contract?" "ஒப்பந்தம் சட்டப்பூர்வமாக செல்லுபடியாக என்ன தேவை?" "एक समझौता कानूनी अनुबंध (Contract) कब बनता है?" "Can a minor (under 18) sign a contract?" "18 வயதுக்குட்பட்டவர்கள் ஒப்பந்தத்தில் கையெழுத்திடலாமா?" "क्या कोई नाबालिग (18 से कम)
+
+pasted
+
+
+Simple Legal Answer Essential Elements (Sec 10): An agreement is a contract if it has: Free Consent, Competent Parties (Adults/Sound Mind), Lawful Consideration (Price), and a Lawful Object. அத்தியாவசிய கூறுகள் (பிரிவு 10): ஒரு ஒப்பந்தம் செல்லுபடியாக இரு தரப்பினரின் சுதந்திரமான சம்மதம், தகுதி, சட்
+
+pasted
+
+User's Question (FAQ)"I am afraid of being arrested for a false case. Can I get bail early?""பொய் வழக்கில் கைது செய்யப்படுவேன் என பயமாக இருக்கிறது. முன்னதாகவே ஜாமீன் பெற முடியுமா?""मुझे झूठे केस में गिरफ्तारी का डर है। क्या मुझे पहले जमानत मिल सकती है?""How long can the police keep me in the station after arrest?""கைது செய்த பிறகு போலீசார் என்னை எவ்வளவு நேரம் ஸ்டேஷனில் வைத்திருக்க முடியும்?""गिरफ्तारी के बाद पुलिस मुझे कितनी देर थाने में रख सकती है?"User's Question (FAQ)"The police are refusing to file my FIR. What can I do?""போலீசார் எனது புகாரைப் பதிவு செய்ய மறுக்கிறார்கள். நான் என்ன செய்வது?""पुलिस मेरी FIR दर्ज नहीं कर रही है। मैं क्या करूँ?""Does the police need a warrant to arrest me?""என்னை கைது செய்ய போலீசாருக்கு வாரண்ட் தேவையா?""क्या पुलिस को मुझे गिरफ्तार करने के लिए वारंट की जरूरत है?"User's Question (FAQ)"Can a wife or parents claim monthly expenses from a person?""மனைவி அல்லது பெற்றோர் ஒருவரிடம் மாதாந்திர பராமரிப்பு செலவு கேட்க முடியுமா?""क्या पत्नी या माता-पिता भरण-पोषण के लिए पैसे मांग सकते हैं?"
+
+Above is crpc
+
+then is IT act
+
+then is contract act
+
+I will give more under legal status and acts. legal status and acts are one file in data folder. I wil give more data later
+
+Show more
+7:32 PM
+📋 JSON Format for CrPC, IT Act, and Contract Act FAQs
+1. CrPC (Criminal Procedure) FAQs - JSON
+json
+{
+  "category": "criminal_procedure",
+  "source": "Bharatiya Nagarik Suraksha Sanhita & Code of Criminal Procedure",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 6,
+  "faqs": [
+    {
+      "id": "faq_crpc_anticipatory_bail_001",
+      "question": {
+        "en": "I am afraid of being arrested for a false case. Can I get bail early?",
+        "hi": "मुझे झूठे केस में गिरफ्तारी का डर है। क्या मुझे पहले जमानत मिल सकती है?",
+        "ta": "பொய் வழக்கில் கைது செய்யப்படுவேன் என பயமாக இருக்கிறது. முன்னதாகவே ஜாமீன் பெற முடியுமா?"
+      },
+      "answer": {
+        "en": "Anticipatory Bail (BNSS 482 / CrPC 438): Yes, you can apply for bail before arrest through the Sessions Court or High Court if you anticipate a false arrest.",
+        "hi": "अग्रिम जमानत (BNSS 482 / CrPC 438): हाँ, गिरफ्तारी से पहले आप सत्र न्यायालय या उच्च न्यायालय में 'अग्रिम जमानत' के लिए आवेदन कर सकते हैं।",
+        "ta": "முன்பிணை (BNSS 482 / CrPC 438): ஆம், கைது செய்யப்படுவதற்கு முன்பே நீங்கள் நீதிமன்றத்தில் 'முன்பிணை' விண்ணப்பித்து ஜாமீன் பெறலாம்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "bail",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "438",
+          "bnss": "482"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["anticipatory bail", "false case", "pre-arrest", "438", "482"],
+          "hi": ["अग्रिम जमानत", "झूठा केस", "गिरफ्तारी"],
+          "ta": ["முன்பிணை", "பொய் வழக்கு", "கைது"]
+        },
+        "court_type": "Sessions Court or High Court",
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_crpc_24hour_rule_002",
+      "question": {
+        "en": "How long can the police keep me in the station after arrest?",
+        "hi": "गिरफ्तारी के बाद पुलिस मुझे कितनी देर थाने में रख सकती है?",
+        "ta": "கைது செய்த பிறகு போலீசார் என்னை எவ்வளவு நேரம் ஸ்டேஷனில் வைத்திருக்க முடியும்?"
+      },
+      "answer": {
+        "en": "24-Hour Rule (BNSS 58 / CrPC 57): The police MUST produce you before a Magistrate within 24 hours of arrest (excluding travel time).",
+        "hi": "24 घंटे का नियम (BNSS 58 / CrPC 57): पुलिस को गिरफ्तारी के 24 घंटे के भीतर आपको मजिस्ट्रेट के सामने पेश करना अनिवार्य है।",
+        "ta": "24 மணிநேர விதி (BNSS 58 / CrPC 57): கைது செய்யப்பட்ட 24 மணிநேரத்திற்குள் போலீசார் உங்களை நீதிமன்றத்தில் ஆஜர்படுத்த வேண்டும்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "arrest_rights",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "57",
+          "bnss": "58"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["24 hours", "arrest", "magistrate", "police custody", "57", "58"],
+          "hi": ["24 घंटे", "गिरफ्तारी", "मजिस्ट्रेट"],
+          "ta": ["24 மணிநேரம்", "கைது", "நீதிபதி"]
+        },
+        "time_limit": "24 hours (excluding travel time)",
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "high",
+        "important_note": "Travel time is excluded from the 24-hour limit"
+      }
+    },
+    {
+      "id": "faq_crpc_fir_refusal_003",
+      "question": {
+        "en": "The police are refusing to file my FIR. What can I do?",
+        "hi": "पुलिस मेरी FIR दर्ज नहीं कर रही है। मैं क्या करूँ?",
+        "ta": "போலீசார் எனது புகாரைப் பதிவு செய்ய மறுக்கிறார்கள். நான் என்ன செய்வது?"
+      },
+      "answer": {
+        "en": "FIR (BNSS 173 / CrPC 154): You can send your complaint to the Superintendent of Police (SP) by post. Under BNSS, you can also file an e-FIR or a Zero FIR at any station.",
+        "hi": "FIR (BNSS 173 / CrPC 154): आप अपनी शिकायत डाक द्वारा एसपी (SP) को भेज सकते हैं। नए कानून (BNSS) के तहत आप ई-एफआईआर (e-FIR) भी दर्ज कर सकते हैं।",
+        "ta": "FIR (BNSS 173 / CrPC 154): உங்கள் புகாரை எஸ்.பி-க்கு (SP) தபால் மூலம் அனுப்பலாம். புதிய சட்டப்படி, நீங்கள் ஆன்லைன் (e-FIR) மூலமும் புகார் அளிக்கலாம்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "fir_filing",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "154",
+          "bnss": "173"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["FIR", "police refusal", "complaint", "SP", "e-FIR", "zero FIR", "154", "173"],
+          "hi": ["एफआईआर", "पुलिस", "शिकायत", "एसपी"],
+          "ta": ["FIR", "போலீஸ்", "புகார்", "எஸ்பி"]
+        },
+        "alternative_options": ["Send to SP by post", "File e-FIR online", "Zero FIR at any station"],
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "medium"
+      }
+    },
+    {
+      "id": "faq_crpc_warrant_004",
+      "question": {
+        "en": "Does the police need a warrant to arrest me?",
+        "hi": "क्या पुलिस को मुझे गिरफ्तार करने के लिए वारंट की जरूरत है?",
+        "ta": "என்னை கைது செய்ய போலீசாருக்கு வாரண்ட் தேவையா?"
+      },
+      "answer": {
+        "en": "Arrest (BNSS 35 / CrPC 41): For serious (cognizable) crimes like theft or assault, police can arrest without a warrant. For minor crimes, they need a Magistrate's order.",
+        "hi": "गिरफ्तारी (BNSS 35 / CrPC 41): गंभीर अपराधों (जैसे चोरी या हत्या) के लिए पुलिस बिना वारंट के गिरफ्तार कर सकती है। छोटे अपराधों के लिए वारंट जरूरी है।",
+        "ta": "கைது (BNSS 35 / CrPC 41): திருட்டு அல்லது கொலை போன்ற பெரிய குற்றங்களுக்கு வாரண்ட் இன்றி கைது செய்யலாம். சிறிய குற்றங்களுக்கு நீதிமன்ற உத்தரவு தேவை."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "arrest_rules",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "41",
+          "bnss": "35"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["warrant", "arrest", "cognizable", "non-cognizable", "41", "35"],
+          "hi": ["वारंट", "गिरफ्तारी", "संज्ञेय"],
+          "ta": ["வாரண்ட்", "கைது", "பெரிய குற்றம்"]
+        },
+        "arrest_types": {
+          "cognizable": "No warrant needed",
+          "non_cognizable": "Warrant required"
+        },
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_crpc_maintenance_005",
+      "question": {
+        "en": "Can a wife or parents claim monthly expenses from a person?",
+        "hi": "क्या पत्नी या माता-पिता भरण-पोषण के लिए पैसे मांग सकते हैं?",
+        "ta": "மனைவி அல்லது பெற்றோர் ஒருவரிடம் மாதாந்திர பராமரிப்பு செலவு கேட்க முடியுமா?"
+      },
+      "answer": {
+        "en": "Maintenance (BNSS 144 / CrPC 125): Yes, a wife, children, or parents who cannot support themselves can claim monthly maintenance through the court.",
+        "hi": "भरण-पोषण (BNSS 144 / CrPC 125): हाँ, पत्नी, बच्चे या माता-पिता जो अपना खर्च नहीं उठा सकते, वे अदालत के माध्यम से मासिक खर्चे की मांग कर सकते हैं।",
+        "ta": "பராமரிப்பு (BNSS 144 / CrPC 125): ஆம், தங்களை பராமரிக்க வசதி இல்லாத மனைவி, குழந்தைகள் அல்லது பெற்றோர் நீதிமன்றம் மூலம் மாதாந்திர பணம் கோரலாம்."
+      },
+      "metadata": {
+        "category": "criminal_procedure",
+        "subcategory": "maintenance",
+        "act": "Bharatiya Nagarik Suraksha Sanhita / Code of Criminal Procedure",
+        "sections": {
+          "crpc": "125",
+          "bnss": "144"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["maintenance", "wife", "parents", "children", "monthly expenses", "125", "144"],
+          "hi": ["भरण-पोषण", "पत्नी", "माता-पिता", "बच्चे"],
+          "ta": ["பராமரிப்பு", "மனைவி", "பெற்றோர்", "குழந்தைகள்"]
+        },
+        "eligible_persons": ["wife", "children", "parents"],
+        "confidence_level": "high",
+        "source_type": "procedure",
+        "severity": "medium"
+      }
+    }
+  ]
+}
+2. IT Act (Cyber Crime) FAQs - JSON
+json
+{
+  "category": "cyber_crime",
+  "source": "Information Technology Act, 2000",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 5,
+  "faqs": [
+    {
+      "id": "faq_it_hacking_001",
+      "question": {
+        "en": "My social media account was hacked. Is it a crime?",
+        "hi": "क्या मेरा सोशल मीडिया अकाउंट हैक होना अपराध है?",
+        "ta": "எனது சமூக ஊடகக் கணக்கு ஹேக் செய்யப்பட்டுள்ளது. இது குற்றமா?"
+      },
+      "answer": {
+        "en": "Hacking (IT Act Section 66): Yes, unauthorized access to someone's account is a crime punishable by up to 3 years imprisonment and fine.",
+        "hi": "हैकिंग (आईटी अधिनियम धारा 66): हाँ, किसी के अकाउंट में अनधिकृत प्रवेश अपराध है, जिसमें 3 साल तक की जेल हो सकती है।",
+        "ta": "ஹேக்கிங் (IT சட்டம் பிரிவு 66): ஆம், அனுமதியின்றி கணக்கை அணுகுவது குற்றம். இதற்கு 3 ஆண்டுகள் வரை சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "hacking",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["hacking", "social media", "unauthorized access", "66"],
+          "hi": ["हैकिंग", "सोशल मीडिया", "अनधिकृत"],
+          "ta": ["ஹேக்கிங்", "சமூக ஊடகம்", "அனுமதியின்றி"]
+        },
+        "punishment": "up to 3 years imprisonment and fine",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    },
+    {
+      "id": "faq_it_password_theft_002",
+      "question": {
+        "en": "Someone is using my password or OTP to steal money. What can I do?",
+        "hi": "कोई मेरे पासवर्ड का इस्तेमाल करके पैसे चुरा रहा है। मैं क्या करूँ?",
+        "ta": "யாரோ எனது கடவுச்சொல்லைப் பயன்படுத்தி பணம் திருடுகிறார்கள். நான் என்ன செய்வது?"
+      },
+      "answer": {
+        "en": "Identity Theft (IT Act Section 66C): Using someone's password to steal money is identity theft, punishable by up to 3 years imprisonment and fine up to ₹1 lakh.",
+        "hi": "पहचान की चोरी (आईटी अधिनियम धारा 66C): किसी के पासवर्ड का उपयोग करके पैसे चुराना अपराध है, जिसमें 3 साल की जेल और ₹1 लाख तक जुर्माना हो सकता है।",
+        "ta": "அடையாளத் திருட்டு (IT சட்டம் பிரிவு 66C): கடவுச்சொல்லைப் பயன்படுத்தி பணம் திருடுவது குற்றம். இதற்கு 3 ஆண்டுகள் சிறை மற்றும் ₹1 லட்சம் வரை அபராதம் உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "identity_theft",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66C"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["identity theft", "password", "OTP", "financial fraud", "66C"],
+          "hi": ["पहचान की चोरी", "पासवर्ड", "ओटीपी"],
+          "ta": ["அடையாளத் திருட்டு", "கடவுச்சொல்", "OTP"]
+        },
+        "punishment": "up to 3 years imprisonment and fine up to ₹1 lakh",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_it_impersonation_003",
+      "question": {
+        "en": "Someone is pretending to be me or my bank online to cheat people.",
+        "hi": "कोई ऑनलाइन मेरी पहचान बताकर ठगी कर रहा है। क्या यह जुर्म है?",
+        "ta": "ஒருவர் என்னைப்போல நடித்து ஆன்லைனில் ஏமாற்றுகிறார். இது சட்டப்படி குற்றமா?"
+      },
+      "answer": {
+        "en": "Cheating by Personation (IT Act Section 66D): Yes, impersonating someone online to cheat is a crime punishable by up to 3 years imprisonment and fine.",
+        "hi": "छद्म रूप धारण कर धोखाधड़ी (आईटी अधिनियम धारा 66D): हाँ, किसी की पहचान बनाकर ऑनलाइन ठगी करना अपराध है, जिसमें 3 साल की जेल हो सकती है।",
+        "ta": "ஆள்மாறாட்டம் மூலம் மோசடி (IT சட்டம் பிரிவு 66D): ஆம், ஆன்லைனில் யாரோ போல் நடித்து ஏமாற்றுவது குற்றம். இதற்கு 3 ஆண்டுகள் சிறை உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "impersonation",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66D"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["impersonation", "fake identity", "cheating", "66D"],
+          "hi": ["छद्म रूप", "नकली पहचान", "धोखाधड़ी"],
+          "ta": ["ஆள்மாறாட்டம்", "போலி அடையாளம்", "மோசடி"]
+        },
+        "punishment": "up to 3 years imprisonment and fine",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_it_privacy_violation_004",
+      "question": {
+        "en": "Someone shared my private photos without my permission. Can I report them?",
+        "hi": "किसी ने मेरी अनुमति के बिना मेरी प्राइवेट फोटो शेयर की है। क्या मैं रिपोर्ट कर सकता हूँ?",
+        "ta": "எனது அனுமதி இல்லாமல் யாரோ எனது புகைப்படங்களைப் பகிர்ந்துள்ளனர். புகார் அளிக்கலாமா?"
+      },
+      "answer": {
+        "en": "Privacy Violation (IT Act Section 66E): Yes, capturing or sharing someone's private images without consent is a crime punishable by up to 3 years imprisonment or fine up to ₹2 lakh.",
+        "hi": "गोपनीयता का उल्लंघन (आईटी अधिनियम धारा 66E): हाँ, किसी की निजी तस्वीर बिना अनुमति के शेयर करना अपराध है, जिसमें 3 साल की जेल या ₹2 लाख तक जुर्माना हो सकता है।",
+        "ta": "தனியுரிமை மீறல் (IT சட்டம் பிரிவு 66E): ஆம், அனுமதியின்றி தனிப்பட்ட புகைப்படங்களைப் பகிர்வது குற்றம். இதற்கு 3 ஆண்டுகள் சிறை அல்லது ₹2 லட்சம் வரை அபராதம் உண்டு."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "privacy_violation",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "66E"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["privacy", "private photos", "consent", "66E"],
+          "hi": ["गोपनीयता", "निजी फोटो", "अनुमति"],
+          "ta": ["தனியுரிமை", "தனிப்பட்ட புகைப்படம்", "அனுமதி"]
+        },
+        "punishment": "up to 3 years imprisonment or fine up to ₹2 lakh",
+        "portal": "cybercrime.gov.in",
+        "helpline": "1930",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "very_high"
+      }
+    },
+    {
+      "id": "faq_it_data_breach_005",
+      "question": {
+        "en": "My personal data was leaked by a company due to their negligence. Can I get money?",
+        "hi": "एक कंपनी ने लापरवाही से मेरा डेटा लीक कर दिया। क्या मैं मुआवज़ा मांग सकता हूँ?",
+        "ta": "ஒரு நிறுவனம் எனது தகவல்களை கசியவிட்டுள்ளது. நான் இழப்பீடு கேட்கலாமா?"
+      },
+      "answer": {
+        "en": "Data Protection (IT Act Section 43A): Yes, if a company fails to protect your sensitive personal data, you can claim compensation for negligence.",
+        "hi": "डेटा संरक्षण (आईटी अधिनियम धारा 43A): हाँ, यदि कोई कंपनी आपके संवेदनशील डेटा की सुरक्षा में विफल रहती है, तो आप लापरवाही के लिए मुआवजे की मांग कर सकते हैं।",
+        "ta": "தரவு பாதுகாப்பு (IT சட்டம் பிரிவு 43A): ஆம், ஒரு நிறுவனம் உங்கள் முக்கியமான தகவல்களைப் பாதுகாக்கத் தவறினால், நீங்கள் இழப்பீடு கோரலாம்."
+      },
+      "metadata": {
+        "category": "cyber_crime",
+        "subcategory": "data_breach",
+        "act": "Information Technology Act, 2000",
+        "sections": {
+          "it_act": "43A"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["data breach", "data leak", "compensation", "negligence", "43A"],
+          "hi": ["डेटा लीक", "मुआवज़ा", "लापरवाही"],
+          "ta": ["தரவு கசிவு", "இழப்பீடு", "அலட்சியம்"]
+        },
+        "remedy": "Compensation for negligence",
+        "portal": "cybercrime.gov.in",
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "high"
+      }
+    }
+  ]
+}
+3. Contract Act FAQs - JSON
+json
+{
+  "category": "contract_law",
+  "source": "Indian Contract Act, 1872",
+  "language_support": ["en", "hi", "ta"],
+  "last_updated": "2025-01-24",
+  "total_faqs": 7,
+  "faqs": [
+    {
+      "id": "faq_contract_essentials_001",
+      "question": {
+        "en": "What makes an agreement a legal contract?",
+        "hi": "एक समझौता कानूनी अनुबंध (Contract) कब बनता है?",
+        "ta": "ஒப்பந்தம் சட்டப்பூர்வமாக செல்லுபடியாக என்ன தேவை?"
+      },
+      "answer": {
+        "en": "Essential Elements (Sec 10): An agreement is a contract if it has: Free Consent, Competent Parties (Adults/Sound Mind), Lawful Consideration (Price), and a Lawful Object.",
+        "hi": "आवश्यक तत्व (धारा 10): एक समझौता अनुबंध तब है जब वह स्वतंत्र सहमति, सक्षम पक्ष, कानूनी प्रतिफल और कानूनी उद्देश्य के साथ किया गया हो।",
+        "ta": "அத்தியாவசிய கூறுகள் (பிரிவு 10): ஒரு ஒப்பந்தம் செல்லுபடியாக இரு தரப்பினரின் சுதந்திரமான சம்மதம், தகுதி, சட்டப்பூர்வமான நோக்கம் மற்றும் மறுபயன் ஆகியவை அவசியம்."
+      },
+      "metadata": {
+        "category": "contract_law",
+        "subcategory": "contract_essentials",
+        "act": "Indian Contract Act, 1872",
+        "sections": {
+          "contract_act": "10"
+        },
+        "jurisdiction": "all-india",
+        "keywords": {
+          "en": ["contract", "agreement", "consent", "consideration", "10"],
+          "hi": ["अनुबंध", "समझौता", "सहमति", "प्रतिफल"],
+          "ta": ["ஒப்பந்தம்", "உடன்பாடு", "சம்மதம்"]
+        },
+        "essential_elements": ["free consent", "competent parties", "lawful consideration", "lawful object"],
+        "confidence_level": "high",
+        "source_type": "statute",
+        "severity": "medium"
+      }
+    },
+    {
+      "id": "faq_contract_minor_002",
+      "question": {
+        "en": "Can a minor (under 18) sign a contract?",
+        "hi": "क्या कोई नाबालिग (18 से कम) अनुबंध पर हस्ताक्षर कर सकता है?",
+        "ta": "18 வயதஉக்குட்பட்டவர்கள் ஒப்பந்தத்தில் கையெழுத்திடலாமா?"
+        },
+      "answer": {
+        "en": "Capacity to Contract (Sec 11): No. A contract with a minor is void-ab-initio (invalid from the start). A minor cannot be sued for breaking a contract.",
+"hi": "अनुबंध की क्षमता (धारा 11): नहीं। नाबालिग के साथ किया गया अनुबंध शुरू से ही शून्य (Void) होता है।",
+"ta": "ஒப்பந்தத் தகுதி (பிரிவு 11): முடியாது. மைனருடன் செய்யப்படும் ஒப்பந்தம் ஆரம்பத்திலிருந்தே செல்லாதது. இதற்காக அவர்கள் மீது வழக்கு தொடர முடியாது."
+},
+"metadata": {
+"category": "contract_law",
+"subcategory": "capacity",
+"act": "Indian Contract Act, 1872",
+"sections": {
+"contract_act": "11"
+},
+"jurisdiction": "all-india",
+"keywords": {
+"en": ["minor", "under 18", "capacity", "void", "11"],
+"hi": ["नाबालिग", "18 से कम", "शून्य"],
+"ta": ["மைனர்", "18 வயதுக்கு கீழ்", "செல்லாது"]
+},
+"contract_status": "void-ab-initio",
+"confidence_level": "high",
+"source_type": "statute",
+"severity": "high"
+}
+},
+{
+"id": "faq_contract_coercion_003",
+"question": {
+"en": "I was forced to sign a contract under threat. Is it valid?",
+"hi": "मुझसे डरा-धमकाकर साइन कराया गया। क्या यह वैध है?",
+"ta": "மிரட்டி என்னிடம் கையெழுத்து வாங்கப்பட்டது. இது செல்லுமா?"
+},
+"answer": {
+"en": "Coercion (Sec 15/19): No. If consent is obtained by threat or force, the contract is voidable. You can ask the court to cancel it.",
+"hi": "पीड़न (धारा 15/19): नहीं। यदि सहमति डराकर ली गई है, तो अनुबंध शून्यकरणीय (Voidable) है। आप इसे रद्द करा सकते हैं।",
+"ta": "வற்புறுத்தல் (பிரிவு 15/19): செல்லாது. மிரட்டிப் பெற்ற சம்மதம் சட்டப்படி செல்லாது. நீங்கள் நீதிமன்றம் மூலம் இதை ரத்து செய்யலாம்."
+},
+"metadata": {
+"category": "contract_law",
+"subcategory": "coercion",
+"act": "Indian Contract Act, 1872",
+"sections": {
+"contract_act": "15/19"
+},
+"jurisdiction": "all-india",
+"keywords": {
+"en": ["coercion", "threat", "force", "voidable", "15", "19"],
+"hi": ["पीड़न", "धमकी", "बल", "शून्यकरणीय"],
+"ta": ["வற்புறுத்தல்", "மிரட்டல்", "பலம்"]
+},
+"contract_status": "voidable",
+"remedy": "Court can cancel the contract",
+"confidence_level": "high",
+"source_type": "statute",
+"severity": "high"
+}
+},
+{
+"id": "faq_contract_fraud_004",
+"question": {
+"en": "Someone lied to me about a product to make me sign. What can I do?",
+"hi": "किसी ने मुझे धोखा देकर साइन कराया। मैं क्या कर सकता हूँ?",
+"ta": "என்னை ஏமாற்றி ஒரு ஒப்பந்தத்தில் கையெழுத்திட வைத்துள்ளனர். நான் என்ன செய்வது?"
+},
+"answer": {
+"en": "Fraud (Sec 17): If a party knowingly gives false information to deceive you, it is fraud. The contract becomes voidable at your option.",
+"hi": "धोखाधड़ी (धारा 17): यदि किसी ने जानबूझकर झूठ बोलकर आपको झांसा दिया है, तो आप उस अनुबंध को रद्द कर सकते हैं।",
+"ta": "மோசடி (பிரிவு 17): ஒருவர் தெரிந்தே பொய் சொல்லி உங்களை ஏமாற்றினால், அது மோசடியாகும். நீங்கள் அந்த ஒப்பந்தத்தை ரத்து செய்யலாம்."
+},
+"metadata": {
+"category": "contract_law",
+"subcategory": "fraud",
+"act": "Indian Contract Act, 1872",
+"sections": {
+"contract_act": "17"
+},
+"jurisdiction": "all-india",
+"keywords": {
+"en": ["fraud", "false information", "deceive", "voidable", "17"],
+"hi": ["धोखाधड़ी", "झूठ", "शून्यकरणीय"],
+"ta": ["மோசடி", "பொய்", "ஏமாற்றுதல்"]
+},
+"contract_status": "voidable",
+"remedy": "Can be cancelled at your option",
+"confidence_level": "high",
+"source_type": "statute",
+"severity": "high"
+}
+},
+{
+"id": "faq_contract_breach_005",
+"question": {
+"en": "The other person broke the contract. Can I get money for my loss?",
+"hi": "दूसरे पक्ष ने अनुबंध तोड़ दिया। क्या मुझे हर्जाना मिल सकता है?",
+"ta": "மற்றவர் ஒப்பந்தத்தை மீறிவிட்டார். எனக்கு ஏற்பட்ட நஷ்டத்திற்கு பணம் கேட்கலாமா?"
+},
+"answer": {
+"en": "Breach of Contract (Sec 73): Yes. The party who suffers from a breach is entitled to receive compensation for any loss or damage naturally caused by the breach.",
+"hi": "अनुबंध का उल्लंघन (धारा 73): हाँ। अनुबंध टूटने से हुए नुकसान के लिए आप उचित मुआवजे के हकदार हैं।",
+"ta": "ஒப்பந்த மீறல் (பிரிவு 73): ஆம். ஒப்பந்தம் மீறப்பட்டதால் உங்களுக்கு ஏற்பட்ட நஷ்டத்திற்கு இழப்பீடு கோர உங்களுக்கு உரிமை உண்டு."
+},
+"metadata": {
+"category": "contract_law",
+"subcategory": "breach",
+"act": "Indian Contract Act, 1872",
+"sections": {
+"contract_act": "73"
+},
+"jurisdiction": "all-india",
+"keywords": {
+"en": ["breach", "compensation", "damages", "loss", "73"],
+"hi": ["उल्लंघन", "मुआवजा", "हर्जाना", "नुकसान"],
+"ta": ["மீறல்", "இழப்பீடு", "நஷ்டம்"]
+},
+"remedy": "Compensation for loss or damage",
+"confidence_level": "high",
+"source_type": "statute",
+"severity": "medium"
+}
+},
+{
+"id": "faq_contract_liquidated_damages_006",
+"question": {
+"en": "What if the contract already mentions a fine for breaking it?",
+"hi": "अगर अनुबंध में पहले से ही जुर्माना लिखा हो तो क्या होगा?",
+"ta": "ஒப்பந்தத்திலேயே அபராதம் குறிப்பிடப்பட்டிருந்தால் என்ன நடக்கும்?"
+},
+"answer": {
+"en": "Liquidated Damages (Sec 74): If a specific sum is mentioned as a penalty, the court will award reasonable compensation not exceeding that amount.",
+"hi": "निर्धारित हर्जाना (धारा 74): यदि हर्जाना पहले से तय है, तो अदालत उस राशि से अधिक नहीं, बल्कि उचित मुआवजा दिलाएगी।",
+"ta": "தண்டனைத் தொகை (பிரிவு 74): ஒப்பந்தத்தில் குறிப்பிட்ட அபராதத் தொகைக்கு மிகாமல், நியாயமான இழப்பீட்டை நீதிமன்றம் வழங்கும்."
+},
+"metadata": {
+"category": "contract_law",
+"subcategory": "liquidated_damages",
+"act": "Indian Contract Act, 1872",
+"sections": {
+"contract_act": "74"
+},
+"jurisdiction": "all-india",
+"keywords": {
+"en": ["liquidated damages", "penalty", "fine", "compensation", "74"],
+"hi": ["निर्धारित हर्जाना", "जुर्माना", "मुआवजा"],
+"ta": ["தண்டனைத் தொகை", "அபராதம்", "இழப்பீடு"]
+},
+"remedy": "Reasonable compensation not exceeding penalty amount",
+"confidence_level": "high",
+"source_type": "statute",
+"severity": "medium"
+}
+},
+{
+"id": "faq_contract_bailment_007",
+"question": {
+"en": "I lost a rented item. Do I have to pay?",
+"hi": "मैंने किराए पर ली गई चीज़ खो दी। क्या मुझे पैसे देने होंगे?",
+"ta": "வாடகைக்கு எடுத்த பொருள் தொலைந்துவிட்டது. நான் பணம் தர வேண்டுமா?"
+},
+"answer": {
+"en": "Bailment (Sec 148/151): Yes. When you take someone's goods for a purpose (rent/repair), you must take 'reasonable care.' If lost due to negligence, you must pay.",
+"hi": "उपनिधान (धारा 148/151): हाँ। यदि आपकी लापरवाही से चीज़ खोई है, तो आपको उसका भुगतान करना होगा।",
+"ta": "ஒப்படைப்பு (பிரிவு 148/151): ஆம். அடுத்தவர் பொருளைப் பயன்படுத்தும்போது அதை கவனமாகப் பாதுகாக்க வேண்டும். உங்கள் தவறால் தொலைந்தால் நஷ்டஈடு தர வேண்டும்."
+},
+"metadata": {
+"category": "contract_law",
+"subcategory": "bailment",
+"act": "Indian Contract Act, 1872",
+"sections": {
+"contract_act": "148/151"
+},
+"jurisdiction": "all-india",
+"keywords": {
+"en": ["bailment", "rent", "lost item", "negligence", "reasonable care", "148", "151"],
+"hi": ["उपनिधान", "किराया", "खोई चीज़", "लापरवाही"],
+"ta": ["ஒப்படைப்பு", "வாடகை", "தொலைந்த பொருள்", "அலட்சியம்"]
+},
+"duty": "reasonable care required",
+"liability": "compensation if lost due to negligence",
+"confidence_level": "high",
+"source_type": "statute",
+"severity": "medium"
+}
+}
+]
+}
